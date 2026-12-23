@@ -1,0 +1,4737 @@
+{
+  "events": [
+    {
+      "event_id": "ethereum:0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3:519",
+      "tx_hash": "0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3",
+      "asset": "USDT",
+      "src": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "dst": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "amount": "1615409498.973240",
+      "time": 1793305463,
+      "block": 26300770,
+      "source_row": 4748,
+      "raw_amount": "1615409498973240",
+      "log_index": 519,
+      "event_order": 519,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1615409498.973240",
+      "hops": 1,
+      "parents": [],
+      "reasons": [],
+      "seed_id": "H0008"
+    },
+    {
+      "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+      "tx_hash": "0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a",
+      "asset": "USDT",
+      "src": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "dst": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "amount": "500000000.000000",
+      "time": 1793305811,
+      "block": 26300799,
+      "source_row": 10426,
+      "raw_amount": "500000000000000",
+      "log_index": 700,
+      "event_order": 700,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "500000000.000000",
+      "hops": 2,
+      "parents": [
+        {
+          "event_id": "ethereum:0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3:519",
+          "amount": "500000000.000000",
+          "seed_id": "H0008",
+          "hops": 2
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+      "tx_hash": "0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c",
+      "asset": "USDT",
+      "src": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "dst": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "amount": "200000000.000000",
+      "time": 1793306003,
+      "block": 26300815,
+      "source_row": 13253,
+      "raw_amount": "200000000000000",
+      "log_index": 916,
+      "event_order": 916,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "199999999.99829227580046157773620026491153506123915",
+      "hops": 2,
+      "parents": [
+        {
+          "event_id": "ethereum:0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3:519",
+          "amount": "199999999.99829227580046157773620026491153506123915",
+          "seed_id": "H0008",
+          "hops": 2
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:25",
+      "tx_hash": "0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0x74edc79fea13bdf1f7841570227127cec493bdd9",
+      "amount": "50000000.000000",
+      "time": 1793306063,
+      "block": 26300820,
+      "source_row": 14649,
+      "raw_amount": "50000000000000",
+      "log_index": 25,
+      "event_order": 25,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "50000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "50000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:27",
+      "tx_hash": "0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668",
+      "asset": "USDT",
+      "src": "0x74edc79fea13bdf1f7841570227127cec493bdd9",
+      "dst": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "amount": "50000000.000000",
+      "time": 1793306063,
+      "block": 26300820,
+      "source_row": 14656,
+      "raw_amount": "50000000000000",
+      "log_index": 27,
+      "event_order": 27,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "50000000.000000",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:25",
+          "amount": "50000000.000000",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:28",
+      "tx_hash": "0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668",
+      "asset": "USDT",
+      "src": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "dst": "0xc06ebbefd94032b85424d51906e2a335efae264b",
+      "amount": "125000.000000",
+      "time": 1793306063,
+      "block": 26300820,
+      "source_row": 14660,
+      "raw_amount": "125000000000",
+      "log_index": 28,
+      "event_order": 28,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "125000.000000",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:27",
+          "amount": "125000.000000",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:31",
+      "tx_hash": "0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668",
+      "asset": "USDT",
+      "src": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "49875000.000000",
+      "time": 1793306063,
+      "block": 26300820,
+      "source_row": 14668,
+      "raw_amount": "49875000000000",
+      "log_index": 31,
+      "event_order": 31,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "49875000.000000",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:27",
+          "amount": "49875000.000000",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61:0",
+      "tx_hash": "0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0x0000000000be226afde21672a5e4adc45692e69d",
+      "amount": "100000000.000000",
+      "time": 1793306171,
+      "block": 26300829,
+      "source_row": 17117,
+      "raw_amount": "100000000000000",
+      "log_index": 0,
+      "event_order": 0,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "100000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "100000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61:1",
+      "tx_hash": "0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61",
+      "asset": "USDT",
+      "src": "0x0000000000be226afde21672a5e4adc45692e69d",
+      "dst": "0x111116058b9828cdcdd810c502b925c14f34ca11",
+      "amount": "100000000.000000",
+      "time": 1793306171,
+      "block": 26300829,
+      "source_row": 17118,
+      "raw_amount": "100000000000000",
+      "log_index": 1,
+      "event_order": 1,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "100000000.000000",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61:0",
+          "amount": "100000000.000000",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:338",
+      "tx_hash": "0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "amount": "50000000.000000",
+      "time": 1793306279,
+      "block": 26300838,
+      "source_row": 18537,
+      "raw_amount": "50000000000000",
+      "log_index": 338,
+      "event_order": 338,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "50000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "50000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:339",
+      "tx_hash": "0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "50000000.000000",
+      "time": 1793306279,
+      "block": 26300838,
+      "source_row": 18538,
+      "raw_amount": "50000000000000",
+      "log_index": 339,
+      "event_order": 339,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "49999999.999900000000000199999999999600000000000800",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:338",
+          "amount": "49999999.999900000000000199999999999600000000000800",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xe7ae9a1566656317b7857aeda4626762a9fd52bc8e5b2c2a054a9ee1eb192509:77",
+      "tx_hash": "0xe7ae9a1566656317b7857aeda4626762a9fd52bc8e5b2c2a054a9ee1eb192509",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "100000.000000",
+      "time": 1793306567,
+      "block": 26300862,
+      "source_row": 25307,
+      "raw_amount": "100000000000",
+      "log_index": 77,
+      "event_order": 77,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000099999999899800000100200399899799599300200400699800",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:338",
+          "amount": "0.000099999999899800000100200399899799599300200400699800",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xaaa5ab3adac987d26640eb3220c64ce54bccc10653bf179a09765c14a391ac5a:429",
+      "tx_hash": "0xaaa5ab3adac987d26640eb3220c64ce54bccc10653bf179a09765c14a391ac5a",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xc4d50263c1e89b65b63c830ff93fadc957064fa4",
+      "amount": "11000.000000",
+      "time": 1793306603,
+      "block": 26300865,
+      "source_row": 25992,
+      "raw_amount": "11000000000",
+      "log_index": 429,
+      "event_order": 429,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000099999998990709100184663125493771185720461947995800",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:338",
+          "amount": "0.000000000000099999998990709100184663125493771185720461947995800",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:0",
+      "tx_hash": "0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "amount": "75000000.000000",
+      "time": 1793306711,
+      "block": 26300874,
+      "source_row": 27807,
+      "raw_amount": "75000000000000",
+      "log_index": 0,
+      "event_order": 0,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "75000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "75000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:1",
+      "tx_hash": "0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "75000000.000000",
+      "time": 1793306711,
+      "block": 26300874,
+      "source_row": 27808,
+      "raw_amount": "75000000000000",
+      "log_index": 1,
+      "event_order": 1,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "74999999.999900000000000133334242424055469880708999",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:338",
+          "amount": "0.000000000000000000000909090899915537274406028413579738052004200",
+          "seed_id": "H0008",
+          "hops": 4
+        },
+        {
+          "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:0",
+          "amount": "74999999.999900000000000133333333333155554343434593",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:266",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "amount": "60000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30652,
+      "raw_amount": "60000000000",
+      "log_index": 266,
+      "event_order": 266,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "59999.999999487682740138473320860079473460518371745",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "59999.999999487682740138473320860079473460518371745",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:269",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "1390000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30653,
+      "raw_amount": "1390000000000",
+      "log_index": 269,
+      "event_order": 269,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1389999.9999881313168132079652665918411351686756121",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "1389999.9999881313168132079652665918411351686756121",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:272",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "amount": "500000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30655,
+      "raw_amount": "500000000000",
+      "log_index": 272,
+      "event_order": 272,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "499999.99999573068950115394434050066227883765309788",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "499999.99999573068950115394434050066227883765309788",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:274",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "110000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30656,
+      "raw_amount": "110000000000",
+      "log_index": 274,
+      "event_order": 274,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "109999.99999906075169025386775491014570134428368153",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "109999.99999906075169025386775491014570134428368153",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:279",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "amount": "330000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30657,
+      "raw_amount": "330000000000",
+      "log_index": 279,
+      "event_order": 279,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "329999.99999718225507076160326473043710403285104460",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "329999.99999718225507076160326473043710403285104460",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:282",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "amount": "3390000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30658,
+      "raw_amount": "3390000000000",
+      "log_index": 282,
+      "event_order": 282,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "3389999.9999710540748178237426285944902505192880037",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "3389999.9999710540748178237426285944902505192880037",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:285",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "100000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30659,
+      "raw_amount": "100000000000",
+      "log_index": 285,
+      "event_order": 285,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "99999.999999146137900230788868100132455767530619581",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "99999.999999146137900230788868100132455767530619581",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:287",
+      "tx_hash": "0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "amount": "4120000.000000",
+      "time": 1793306867,
+      "block": 26300886,
+      "source_row": 30660,
+      "raw_amount": "4120000000000",
+      "log_index": 287,
+      "event_order": 287,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4119999.9999648208814895085013657254571776222615267",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "4119999.9999648208814895085013657254571776222615267",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:0",
+      "tx_hash": "0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "amount": "14999999.999999",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32628,
+      "raw_amount": "14999999999999",
+      "log_index": 0,
+      "event_order": 0,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "14999999.999999",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "14999999.999999",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:1",
+      "tx_hash": "0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "amount": "14999999.999999",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32629,
+      "raw_amount": "14999999999999",
+      "log_index": 1,
+      "event_order": 1,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "14999999.999998999999999866666666667733334545447244",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:0",
+          "amount": "0.000099999999999866666666666844445656565407",
+          "seed_id": "H0008",
+          "hops": 4
+        },
+        {
+          "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:0",
+          "amount": "14999999.999899000000000000000000000888888888881837",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+      "tx_hash": "0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "amount": "5000000.000000",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32687,
+      "raw_amount": "5000000000000",
+      "log_index": 332,
+      "event_order": 332,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "5000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "5000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:333",
+      "tx_hash": "0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "amount": "5000000.000000",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32688,
+      "raw_amount": "5000000000000",
+      "log_index": 333,
+      "event_order": 333,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4999999.9999999999999999999999999991111111111359408",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:0",
+          "amount": "0.000099999999999999999999999111111111118163",
+          "seed_id": "H0008",
+          "hops": 4
+        },
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "4999999.9999000000000000000000000000000000000177778",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:688",
+      "tx_hash": "0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xec4fb7e7c35c241e1138a2d8cfbb09f3ad1ccb22",
+      "amount": "692922.296876",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32782,
+      "raw_amount": "692922296876",
+      "log_index": 688,
+      "event_order": 688,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "692922.296876",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "692922.296876",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+      "tx_hash": "0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66",
+      "asset": "USDT",
+      "src": "0xec4fb7e7c35c241e1138a2d8cfbb09f3ad1ccb22",
+      "dst": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "amount": "692922.296876",
+      "time": 1793306963,
+      "block": 26300894,
+      "source_row": 32783,
+      "raw_amount": "692922296876",
+      "log_index": 690,
+      "event_order": 690,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "692922.296876",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:688",
+          "amount": "692922.296876",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:0",
+      "tx_hash": "0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0xec4fb7e7c35c241e1138a2d8cfbb09f3ad1ccb22",
+      "amount": "706623.335938",
+      "time": 1793306975,
+      "block": 26300895,
+      "source_row": 32804,
+      "raw_amount": "706623335938",
+      "log_index": 0,
+      "event_order": 0,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "706623.335938",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "706623.335938",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:2",
+      "tx_hash": "0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490",
+      "asset": "USDT",
+      "src": "0xec4fb7e7c35c241e1138a2d8cfbb09f3ad1ccb22",
+      "dst": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "amount": "706623.335938",
+      "time": 1793306975,
+      "block": 26300895,
+      "source_row": 32891,
+      "raw_amount": "706623335938",
+      "log_index": 2,
+      "event_order": 2,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "706623.335938",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:0",
+          "amount": "706623.335938",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6:70",
+      "tx_hash": "0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0x9b1303ebf09bc51b7fac376c9e421e8daae63b82",
+      "amount": "28600454.367187",
+      "time": 1793306975,
+      "block": 26300895,
+      "source_row": 32996,
+      "raw_amount": "28600454367187",
+      "log_index": 70,
+      "event_order": 70,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "28600454.367187",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "28600454.367187",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6:75",
+      "tx_hash": "0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6",
+      "asset": "USDT",
+      "src": "0x9b1303ebf09bc51b7fac376c9e421e8daae63b82",
+      "dst": "0xa17581a9e3356d9a858b789d68b4d866e593ae94",
+      "amount": "28600454.367187",
+      "time": 1793306975,
+      "block": 26300895,
+      "source_row": 33002,
+      "raw_amount": "28600454367187",
+      "log_index": 75,
+      "event_order": 75,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "28600454.367187",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6:70",
+          "amount": "28600454.367187",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "defi_role_unknown"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xf96938d66212617604d88a692ef590a324adc46cf3cd0b90e992ed604d2edfe7:37",
+      "tx_hash": "0xf96938d66212617604d88a692ef590a324adc46cf3cd0b90e992ed604d2edfe7",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "37558.298173",
+      "time": 1793307035,
+      "block": 26300900,
+      "source_row": 33892,
+      "raw_amount": "37558298173",
+      "log_index": 37,
+      "event_order": 37,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000099999999733747255338540614715246455391397246440430",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000099999999733747255338540614715246455391397246440430",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xc0fab33d0ec562d3feef6b23946402b1af80dade21ab4f5fbea7384cc4615183:435",
+      "tx_hash": "0xc0fab33d0ec562d3feef6b23946402b1af80dade21ab4f5fbea7384cc4615183",
+      "asset": "USDT",
+      "src": "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+      "dst": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "amount": "190000000.000000",
+      "time": 1793307179,
+      "block": 26300911,
+      "source_row": 35435,
+      "raw_amount": "190000000000000",
+      "log_index": 435,
+      "event_order": 435,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "189999999.99837766201043849884939025166595830817720",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fc0ef33a767132edad434834a5555b30fcb5a171206c03b86175ef6dafac81c:916",
+          "amount": "189999999.99837766201043849884939025166595830817720",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb:203",
+      "tx_hash": "0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb",
+      "asset": "USDT",
+      "src": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "dst": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+      "amount": "10000000.000000",
+      "time": 1793307479,
+      "block": 26300936,
+      "source_row": 39125,
+      "raw_amount": "10000000000000",
+      "log_index": 203,
+      "event_order": 203,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9999999.9999146137900230788868100132455767530619579",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc0fab33d0ec562d3feef6b23946402b1af80dade21ab4f5fbea7384cc4615183:435",
+          "amount": "9999999.9999146137900230788868100132455767530619579",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "defi_role_unknown"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1fb992f92a45afec23d7d5740c7958a644fb90ef0cba19ca39bd2c6534fb670b:389",
+      "tx_hash": "0x1fb992f92a45afec23d7d5740c7958a644fb90ef0cba19ca39bd2c6534fb670b",
+      "asset": "USDT",
+      "src": "0x9749292d74fd460982d0912ea9515ea24736c762",
+      "dst": "0x811f15855476156ebf86ba3b84fafb8ceaa4e84c",
+      "amount": "175000000.000000",
+      "time": 1793307551,
+      "block": 26300942,
+      "source_row": 40072,
+      "raw_amount": "175000000000000",
+      "log_index": 389,
+      "event_order": 389,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "175000000.000000",
+      "hops": 3,
+      "parents": [
+        {
+          "event_id": "ethereum:0x68d7d69deaeb9750c38020b4f8d3728146ca8d2267eba1e38cf9b56722ad659a:700",
+          "amount": "175000000.000000",
+          "seed_id": "H0008",
+          "hops": 3
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6:333",
+      "tx_hash": "0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6",
+      "asset": "USDT",
+      "src": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "dst": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+      "amount": "50000000.000000",
+      "time": 1793307611,
+      "block": 26300947,
+      "source_row": 40847,
+      "raw_amount": "50000000000000",
+      "log_index": 333,
+      "event_order": 333,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "49999999.999573068950115394434050066227883765309789",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc0fab33d0ec562d3feef6b23946402b1af80dade21ab4f5fbea7384cc4615183:435",
+          "amount": "49999999.999573068950115394434050066227883765309789",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "defi_role_unknown"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+      "tx_hash": "0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8",
+      "asset": "USDT",
+      "src": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "dst": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "amount": "130000000.000000",
+      "time": 1793307719,
+      "block": 26300956,
+      "source_row": 42463,
+      "raw_amount": "130000000000000",
+      "log_index": 382,
+      "event_order": 382,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "129999999.99888997927030002552853017219249778980545",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc0fab33d0ec562d3feef6b23946402b1af80dade21ab4f5fbea7384cc4615183:435",
+          "amount": "129999999.99888997927030002552853017219249778980545",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:132",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "2000000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44667,
+      "raw_amount": "2000000000000",
+      "log_index": 132,
+      "event_order": 132,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1999999.9999829227580046157773620026491153506123915",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "1999999.9999829227580046157773620026491153506123915",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:135",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "amount": "740000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44668,
+      "raw_amount": "740000000000",
+      "log_index": 135,
+      "event_order": 135,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "739999.99999368142046170783762394098017267972658488",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "739999.99999368142046170783762394098017267972658488",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:138",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "amount": "80000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44670,
+      "raw_amount": "80000000000",
+      "log_index": 138,
+      "event_order": 138,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "79999.999999316910320184631094480105964614024495666",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "79999.999999316910320184631094480105964614024495666",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:140",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "180000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44672,
+      "raw_amount": "180000000000",
+      "log_index": 140,
+      "event_order": 140,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "179999.99999846304822041541996258023842038155511524",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "179999.99999846304822041541996258023842038155511524",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:145",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "amount": "760000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44673,
+      "raw_amount": "760000000000",
+      "log_index": 145,
+      "event_order": 145,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "759999.99999351064804175399539756100666383323270877",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "759999.99999351064804175399539756100666383323270877",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:148",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "amount": "6740000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44674,
+      "raw_amount": "6740000000000",
+      "log_index": 148,
+      "event_order": 148,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "6739999.9999424496944755551697099489275187315637593",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "6739999.9999424496944755551697099489275187315637593",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:151",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "140000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44675,
+      "raw_amount": "140000000000",
+      "log_index": 151,
+      "event_order": 151,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "139999.99999880459306032310441534018543807454286740",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "139999.99999880459306032310441534018543807454286740",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:153",
+      "tx_hash": "0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "amount": "9360000.000000",
+      "time": 1793307887,
+      "block": 26300970,
+      "source_row": 44676,
+      "raw_amount": "9360000000000",
+      "log_index": 153,
+      "event_order": 153,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9359999.9999200785074616018380541723978598408659918",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "9359999.9999200785074616018380541723978598408659918",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:1",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "4170000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45642,
+      "raw_amount": "4170000000000",
+      "log_index": 1,
+      "event_order": 1,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4169999.9999643939504396238957997755234055060268362",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "4169999.9999643939504396238957997755234055060268362",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:4",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "amount": "1920000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45793,
+      "raw_amount": "1920000000000",
+      "log_index": 4,
+      "event_order": 4,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1919999.9999836058476844311462675225431507365878957",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "1919999.9999836058476844311462675225431507365878957",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:6",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "amount": "90000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45865,
+      "raw_amount": "90000000000",
+      "log_index": 6,
+      "event_order": 6,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "89999.999999231524110207709981290119210190777557608",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "89999.999999231524110207709981290119210190777557608",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:11",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "amount": "210000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45687,
+      "raw_amount": "210000000000",
+      "log_index": 11,
+      "event_order": 11,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "209999.99999820688959048465662301027815711181430108",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "209999.99999820688959048465662301027815711181430108",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:13",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "390000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45722,
+      "raw_amount": "390000000000",
+      "log_index": 13,
+      "event_order": 13,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "389999.99999666993781090007658559051657749336941630",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "389999.99999666993781090007658559051657749336941630",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:18",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "amount": "1140000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45740,
+      "raw_amount": "1140000000000",
+      "log_index": 18,
+      "event_order": 18,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1139999.9999902659720626309930963415099957498490630",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "1139999.9999902659720626309930963415099957498490630",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:21",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "amount": "12480000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45749,
+      "raw_amount": "12480000000000",
+      "log_index": 21,
+      "event_order": 21,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "12479999.999893438009948802450738896530479787821321",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "12479999.999893438009948802450738896530479787821321",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:24",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "300000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45757,
+      "raw_amount": "300000000000",
+      "log_index": 24,
+      "event_order": 24,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "299999.99999743841370069236660430039736730259185869",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "299999.99999743841370069236660430039736730259185869",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:26",
+      "tx_hash": "0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "amount": "9300000.000000",
+      "time": 1793307959,
+      "block": 26300976,
+      "source_row": 45758,
+      "raw_amount": "9300000000000",
+      "log_index": 26,
+      "event_order": 26,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9299999.9999205908247214633647333123183863803476194",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "9299999.9999205908247214633647333123183863803476194",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+      "tx_hash": "0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8",
+      "asset": "USDT",
+      "src": "0x77edef23fbd05921c26fe29fcc3a65e14d2ac3eb",
+      "dst": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "amount": "80000000.000000",
+      "time": 1793308007,
+      "block": 26300980,
+      "source_row": 46756,
+      "raw_amount": "80000000000000",
+      "log_index": 701,
+      "event_order": 701,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "79999999.999316910320184631094480105964614024495651",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xd2e7e5e6ee32a3552de469d97e90d83b707d314ffe7b8747786de92daa3fc3d8:382",
+          "amount": "79999999.999316910320184631094480105964614024495651",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xdae2e1057c9505feffa24bd6cd2007a1caf6fb8a2c1f76a8aa3e677429705c87:272",
+      "tx_hash": "0xdae2e1057c9505feffa24bd6cd2007a1caf6fb8a2c1f76a8aa3e677429705c87",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "22532.233820",
+      "time": 1793308043,
+      "block": 26300983,
+      "source_row": 47162,
+      "raw_amount": "22532233820",
+      "log_index": 272,
+      "event_order": 272,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.00000000000026625274347980671113454931447921392880267366488699",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.00000000000026625274347980671113454931447921392880267366488699",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:3",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "2720000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47827,
+      "raw_amount": "2720000000000",
+      "log_index": 3,
+      "event_order": 3,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "2719999.9999767749508862774572123236027968768328521",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "2719999.9999767749508862774572123236027968768328521",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:6",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "amount": "1260000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47902,
+      "raw_amount": "1260000000000",
+      "log_index": 6,
+      "event_order": 6,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1259999.9999892413375429079397380616689426708858065",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "1259999.9999892413375429079397380616689426708858065",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:8",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "amount": "60000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47908,
+      "raw_amount": "60000000000",
+      "log_index": 8,
+      "event_order": 8,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "59999.999999487682740138473320860079473460518371738",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "59999.999999487682740138473320860079473460518371738",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:13",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "amount": "160000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47775,
+      "raw_amount": "160000000000",
+      "log_index": 13,
+      "event_order": 13,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "159999.99999863382064036926218896021192922804899130",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "159999.99999863382064036926218896021192922804899130",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:15",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "260000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47779,
+      "raw_amount": "260000000000",
+      "log_index": 15,
+      "event_order": 15,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "259999.99999777995854060005105706034438499557961086",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "259999.99999777995854060005105706034438499557961086",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:20",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "amount": "660000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47793,
+      "raw_amount": "660000000000",
+      "log_index": 20,
+      "event_order": 20,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "659999.99999436451014152320652946087420806570208912",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "659999.99999436451014152320652946087420806570208912",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:23",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "amount": "7840000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47802,
+      "raw_amount": "7840000000000",
+      "log_index": 23,
+      "event_order": 23,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "7839999.9999330572113780938472590503845321744005737",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "7839999.9999330572113780938472590503845321744005737",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:26",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "200000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47811,
+      "raw_amount": "200000000000",
+      "log_index": 26,
+      "event_order": 26,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "199999.99999829227580046157773620026491153506123913",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "199999.99999829227580046157773620026491153506123913",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:28",
+      "tx_hash": "0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "amount": "6840000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47817,
+      "raw_amount": "6840000000000",
+      "log_index": 28,
+      "event_order": 28,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "6839999.9999415958323757859585780490599744990943781",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "6839999.9999415958323757859585780490599744990943781",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb6d7d3ffcbdd0465e1ab743a8d943218176cac7b15edefa7b7bcd5e853e4266f:429",
+      "tx_hash": "0xb6d7d3ffcbdd0465e1ab743a8d943218176cac7b15edefa7b7bcd5e853e4266f",
+      "asset": "USDT",
+      "src": "0x811f15855476156ebf86ba3b84fafb8ceaa4e84c",
+      "dst": "0xaa246bf639586a6ba46762d378ce50ca4fc654a0",
+      "amount": "175000000.000000",
+      "time": 1793308103,
+      "block": 26300988,
+      "source_row": 47854,
+      "raw_amount": "175000000000000",
+      "log_index": 429,
+      "event_order": 429,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "175000000.000000",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1fb992f92a45afec23d7d5740c7958a644fb90ef0cba19ca39bd2c6534fb670b:389",
+          "amount": "175000000.000000",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x86720f9fe0d7f0b42c9405df52d316c58b08456e8c3aad79e6fcd2ce374bac9b:290",
+      "tx_hash": "0x86720f9fe0d7f0b42c9405df52d316c58b08456e8c3aad79e6fcd2ce374bac9b",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x0bf9244f5f50d79497f58564ee3ab77ef38e28a8",
+      "amount": "20892.467389",
+      "time": 1793308127,
+      "block": 26300990,
+      "source_row": 48288,
+      "raw_amount": "20892467389",
+      "log_index": 290,
+      "event_order": 290,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000011816526684943252465360340149131100334724171485646",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000011816526684943252465360340149131100334724171485646",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:10",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "amount": "180000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48449,
+      "raw_amount": "180000000000",
+      "log_index": 10,
+      "event_order": 10,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "179999.99999846304822041541996258023842038155511521",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "179999.99999846304822041541996258023842038155511521",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:15",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "amount": "480000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48458,
+      "raw_amount": "480000000000",
+      "log_index": 15,
+      "event_order": 15,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "479999.99999590146192110778656688063578768414697391",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "479999.99999590146192110778656688063578768414697391",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:18",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "4650000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48465,
+      "raw_amount": "4650000000000",
+      "log_index": 18,
+      "event_order": 18,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4649999.9999602954123607316823666561591931901738097",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "4649999.9999602954123607316823666561591931901738097",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:21",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "amount": "3600000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48466,
+      "raw_amount": "3600000000000",
+      "log_index": 21,
+      "event_order": 21,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "3599999.9999692609644083083992516047684076311023043",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "3599999.9999692609644083083992516047684076311023043",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:23",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "780000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48469,
+      "raw_amount": "780000000000",
+      "log_index": 23,
+      "event_order": 23,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "779999.99999333987562180015317118103315498673883260",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "779999.99999333987562180015317118103315498673883260",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:28",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "amount": "1590000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48485,
+      "raw_amount": "1590000000000",
+      "log_index": 28,
+      "event_order": 28,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1589999.9999864235926136695430027921060467037368511",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "1589999.9999864235926136695430027921060467037368511",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:31",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "amount": "10680000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48491,
+      "raw_amount": "10680000000000",
+      "log_index": 31,
+      "event_order": 31,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "10679999.999908807527744648251113094146275972270169",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "10679999.999908807527744648251113094146275972270169",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:34",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0xc5af84701f98fa483ece78af83f11b6c38aca71d",
+      "amount": "150000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48499,
+      "raw_amount": "150000000000",
+      "log_index": 34,
+      "event_order": 34,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "149999.99999871920685034618330215019868365129592935",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "149999.99999871920685034618330215019868365129592935",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:37",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "1320000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48504,
+      "raw_amount": "1320000000000",
+      "log_index": 37,
+      "event_order": 37,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "1319999.9999887290202830464130589217484161314041783",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "1319999.9999887290202830464130589217484161314041783",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:39",
+      "tx_hash": "0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "amount": "6570000.000000",
+      "time": 1793308151,
+      "block": 26300992,
+      "source_row": 48506,
+      "raw_amount": "6570000000000",
+      "log_index": 39,
+      "event_order": 39,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "6569999.9999439012600451628286341787023439267617054",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "6569999.9999439012600451628286341787023439267617054",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x9a7645882a20445c5a731a15f34e1757f0b6c52e8f51a4ddb8c09cdc424295ce:424",
+      "tx_hash": "0x9a7645882a20445c5a731a15f34e1757f0b6c52e8f51a4ddb8c09cdc424295ce",
+      "asset": "USDT",
+      "src": "0x7aa4d3029e4c6a8e916300014ad95b6d6c03bfd1",
+      "dst": "0xccbef95633adb5cd2b5038db5a38d77e726ca263",
+      "amount": "30000000.000000",
+      "time": 1793308271,
+      "block": 26301002,
+      "source_row": 50506,
+      "raw_amount": "30000000000000",
+      "log_index": 424,
+      "event_order": 424,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "29999999.999743841370069236660430039736730259185870",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x279d12e9a7f594eeaf0eb83fe649f7f2cdf82ced156a82f85014dc56369b36d8:701",
+          "amount": "29999999.999743841370069236660430039736730259185870",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x11be88b460501b4652e760c41e08cc1f18575e14b6c6ffbb3383e043c2decf34:288",
+      "tx_hash": "0x11be88b460501b4652e760c41e08cc1f18575e14b6c6ffbb3383e043c2decf34",
+      "asset": "USDT",
+      "src": "0xaa246bf639586a6ba46762d378ce50ca4fc654a0",
+      "dst": "0xe3478b0bb1a5084567c319096437924948be1964",
+      "amount": "127.672480",
+      "time": 1793308379,
+      "block": 26301011,
+      "source_row": 51829,
+      "raw_amount": "127672480",
+      "log_index": 288,
+      "event_order": 288,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "127.672480",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xb6d7d3ffcbdd0465e1ab743a8d943218176cac7b15edefa7b7bcd5e853e4266f:429",
+          "amount": "127.672480",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1e6f851d072ae0ad448dca2446552cbb4e76516029b34980d5189e4353aae7a7:132",
+      "tx_hash": "0x1e6f851d072ae0ad448dca2446552cbb4e76516029b34980d5189e4353aae7a7",
+      "asset": "USDT",
+      "src": "0xccbef95633adb5cd2b5038db5a38d77e726ca263",
+      "dst": "0xb171ca86f82070282138352ff7111b494060c8c3",
+      "amount": "30000000.000000",
+      "time": 1793308571,
+      "block": 26301027,
+      "source_row": 54134,
+      "raw_amount": "30000000000000",
+      "log_index": 132,
+      "event_order": 132,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "29999999.999743841370069236660430039736730259185870",
+      "hops": 7,
+      "parents": [
+        {
+          "event_id": "ethereum:0x9a7645882a20445c5a731a15f34e1757f0b6c52e8f51a4ddb8c09cdc424295ce:424",
+          "amount": "29999999.999743841370069236660430039736730259185870",
+          "seed_id": "H0008",
+          "hops": 7
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x9fa458768e9d2702b7804413a1f195a48c552bcdfbcca85a5a1280f6e18236fd:173",
+      "tx_hash": "0x9fa458768e9d2702b7804413a1f195a48c552bcdfbcca85a5a1280f6e18236fd",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "5000.000000",
+      "time": 1793308583,
+      "block": 26301028,
+      "source_row": 54312,
+      "raw_amount": "5000000000",
+      "log_index": 173,
+      "event_order": 173,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000000000000056558788526979777558842311839559691723160165536795",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000000000000056558788526979777558842311839559691723160165536795",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xe381afda1418de425c021759fefae34c572295ccd2484f9bc4954ba022cb1176:118",
+      "tx_hash": "0xe381afda1418de425c021759fefae34c572295ccd2484f9bc4954ba022cb1176",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "93599.999999",
+      "time": 1793309687,
+      "block": 26301120,
+      "source_row": 67831,
+      "raw_amount": "93599999999",
+      "log_index": 118,
+      "event_order": 118,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.00000000000000000000000000000000000011311757693310744300837269619037385410309260534559",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.00000000000000000000000000000000000011311757693310744300837269619037385410309260534559",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x113a6f9e4566b3b5f4b0a97f447ee4f8990cdc4a895a7ce12a76befa98278204:2",
+      "tx_hash": "0x113a6f9e4566b3b5f4b0a97f447ee4f8990cdc4a895a7ce12a76befa98278204",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "amount": "218400.000001",
+      "time": 1793309699,
+      "block": 26301121,
+      "source_row": 67984,
+      "raw_amount": "218400000001",
+      "log_index": 2,
+      "event_order": 2,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.00000000000000000000000000000000000000000000012085211205397671134706816707873549838330625713343",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.00000000000000000000000000000000000000000000012085211205397671134706816707873549838330625713343",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x965433a271efebbbac4038db86e7d50dc75b84593fc031fed3c7571c715a45d3:859",
+      "tx_hash": "0x965433a271efebbbac4038db86e7d50dc75b84593fc031fed3c7571c715a45d3",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "5000.000000",
+      "time": 1793309855,
+      "block": 26301134,
+      "source_row": 70179,
+      "raw_amount": "5000000000",
+      "log_index": 859,
+      "event_order": 859,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000000000000000000000000000000000000000000000055335215034973061565031164970480443456961130860775",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000000000000000000000000000000000000000000000000000000055335215034973061565031164970480443456961130860775",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xf45dc247d5ddec1254bf485d27a34bdbbe86af78599a88720e9b4afa2f20acc0:48",
+      "tx_hash": "0xf45dc247d5ddec1254bf485d27a34bdbbe86af78599a88720e9b4afa2f20acc0",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "41940.919341",
+      "time": 1793310215,
+      "block": 26301164,
+      "source_row": 74583,
+      "raw_amount": "41940919341",
+      "log_index": 48,
+      "event_order": 48,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000000000000000000000000000000000000000000000011067042980607391540311746482192171000414110789034",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000000000000000000000000000000000000000000000011067042980607391540311746482192171000414110789034",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x9b0ba65bcf4735e10c4df0aa52873c2f6a5891af6ad66abef6ba17098f0c2515:151",
+      "tx_hash": "0x9b0ba65bcf4735e10c4df0aa52873c2f6a5891af6ad66abef6ba17098f0c2515",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "6221.661213",
+      "time": 1793313191,
+      "block": 26301412,
+      "source_row": 112508,
+      "raw_amount": "6221661213",
+      "log_index": 151,
+      "event_order": 151,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000026387220348575920019718416241071142465736078305514",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000026387220348575920019718416241071142465736078305514",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x356689af4cd874ab213edf63d90d87b7b057d8d19a67ddddfb3a374466215a3a:286",
+      "tx_hash": "0x356689af4cd874ab213edf63d90d87b7b057d8d19a67ddddfb3a374466215a3a",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "amount": "300.000000",
+      "time": 1793313263,
+      "block": 26301418,
+      "source_row": 113512,
+      "raw_amount": "300000000",
+      "log_index": 286,
+      "event_order": 286,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000042411842511937712832419755534604480634621721792758",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000042411842511937712832419755534604480634621721792758",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x861857e3bc9e1a7bcc8b9d3b0e8f4d0b8cfb53a54ae077060e6eb8f05afb1b37:241",
+      "tx_hash": "0x861857e3bc9e1a7bcc8b9d3b0e8f4d0b8cfb53a54ae077060e6eb8f05afb1b37",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "19774.254810",
+      "time": 1793313503,
+      "block": 26301438,
+      "source_row": 116853,
+      "raw_amount": "19774254810",
+      "log_index": 241,
+      "event_order": 241,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000014137280765819202917599337498361681172385920218489",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000014137280765819202917599337498361681172385920218489",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca:535",
+      "tx_hash": "0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "amount": "97328.188031",
+      "time": 1793314223,
+      "block": 26301498,
+      "source_row": 125194,
+      "raw_amount": "97328188031",
+      "log_index": 535,
+      "event_order": 535,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070854024642395848749567585346081317231525958233828",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070854024642395848749567585346081317231525958233828",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca:540",
+      "tx_hash": "0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "amount": "878.229943",
+      "time": 1793314223,
+      "block": 26301498,
+      "source_row": 125198,
+      "raw_amount": "878229943",
+      "log_index": 540,
+      "event_order": 540,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000063934331134565311109104502499639913907284071487618",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000063934331134565311109104502499639913907284071487618",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "business_boundary"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x9b0406cc9bbfd17609e4bd114a087cb87abbbe25d6b36a1589be2dae2f286fed:472",
+      "tx_hash": "0x9b0406cc9bbfd17609e4bd114a087cb87abbbe25d6b36a1589be2dae2f286fed",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0xc4d50263c1e89b65b63c830ff93fadc957064fa4",
+      "amount": "2000.000000",
+      "time": 1793314535,
+      "block": 26301524,
+      "source_row": 128374,
+      "raw_amount": "2000000000",
+      "log_index": 472,
+      "event_order": 472,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000072799075512560739706706620075581197272235956388202",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000072799075512560739706706620075581197272235956388202",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xb3778414af593f5b74feb3bc6f55ff97c08221d3f267c28035501952ba5e8b3e:105",
+      "tx_hash": "0xb3778414af593f5b74feb3bc6f55ff97c08221d3f267c28035501952ba5e8b3e",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "amount": "12255.646449",
+      "time": 1793314907,
+      "block": 26301555,
+      "source_row": 132459,
+      "raw_amount": "12255646449",
+      "log_index": 105,
+      "event_order": 105,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000036399537459278187139048517358400232531079626905782",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000036399537459278187139048517358400232531079626905782",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x8f81807301851a8231228098187e2e99e5e524cafd91a06ffb6d61117e522531:392",
+      "tx_hash": "0x8f81807301851a8231228098187e2e99e5e524cafd91a06ffb6d61117e522531",
+      "asset": "USDT",
+      "src": "0xbeef02961503351625926ea9a11ae13b29f5c555",
+      "dst": "0x8999c5554a983e9b9679ccfab3709830dce75a0b",
+      "amount": "31505.000000",
+      "time": 1793314979,
+      "block": 26301561,
+      "source_row": 133397,
+      "raw_amount": "31505000000",
+      "log_index": 392,
+      "event_order": 392,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000297002182714304792679390366105038353094218",
+      "hops": 4,
+      "parents": [
+        {
+          "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:332",
+          "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000297002182714304792679390366105038353094218",
+          "seed_id": "H0008",
+          "hops": 4
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc:483",
+      "tx_hash": "0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc",
+      "asset": "USDT",
+      "src": "0xc06ebbefd94032b85424d51906e2a335efae264b",
+      "dst": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "amount": "125273.638690",
+      "time": 1793315147,
+      "block": 26301575,
+      "source_row": 134950,
+      "raw_amount": "125273638690",
+      "log_index": 483,
+      "event_order": 483,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "125000.000000",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:28",
+          "amount": "125000.000000",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc:484",
+      "tx_hash": "0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc",
+      "asset": "USDT",
+      "src": "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae",
+      "dst": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "amount": "125273.638690",
+      "time": 1793315147,
+      "block": 26301575,
+      "source_row": 134951,
+      "raw_amount": "125273638690",
+      "log_index": 484,
+      "event_order": 484,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "125000.000000",
+      "hops": 7,
+      "parents": [
+        {
+          "event_id": "ethereum:0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc:483",
+          "amount": "125000.000000",
+          "seed_id": "H0008",
+          "hops": 7
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xf90925cf3c508619edef5d740dfba26dfe292a684707858921f9d6f5a52b135c:208",
+      "tx_hash": "0xf90925cf3c508619edef5d740dfba26dfe292a684707858921f9d6f5a52b135c",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "amount": "36333.440719",
+      "time": 1793317823,
+      "block": 26301796,
+      "source_row": 164797,
+      "raw_amount": "36333440719",
+      "log_index": 208,
+      "event_order": 208,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "14872.237941535711796230654733106920186064859144259",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "14872.237941535711796230654733106920186064859144259",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "defi_role_unknown"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:139",
+      "tx_hash": "0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "amount": "22537.366103",
+      "time": 1793318027,
+      "block": 26301813,
+      "source_row": 167476,
+      "raw_amount": "22537366103",
+      "log_index": 139,
+      "event_order": 139,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9225.1398333447619225006544624855190245970772586348",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "9225.1398333447619225006544624855190245970772586348",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:142",
+      "tx_hash": "0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22",
+      "asset": "USDT",
+      "src": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "dst": "0xc602fa28369f92f964f30d02d0db42662130180f",
+      "amount": "22537.366103",
+      "time": 1793318027,
+      "block": 26301813,
+      "source_row": 167477,
+      "raw_amount": "22537366103",
+      "log_index": 142,
+      "event_order": 142,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9225.1398333447619225006544624855190245970772586348",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:139",
+          "amount": "9225.1398333447619225006544624855190245970772586348",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:144",
+      "tx_hash": "0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22",
+      "asset": "USDT",
+      "src": "0xc602fa28369f92f964f30d02d0db42662130180f",
+      "dst": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+      "amount": "22537.366103",
+      "time": 1793318027,
+      "block": 26301813,
+      "source_row": 167478,
+      "raw_amount": "22537366103",
+      "log_index": 144,
+      "event_order": 144,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "9225.1398333447619225006544624855190245970772586348",
+      "hops": 7,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:142",
+          "amount": "9225.1398333447619225006544624855190245970772586348",
+          "seed_id": "H0008",
+          "hops": 7
+        }
+      ],
+      "reasons": [
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x0f32830e5cd5cc820d11760dda01419e718828eda1dd88ed7a683965feb395b4:72",
+      "tx_hash": "0x0f32830e5cd5cc820d11760dda01419e718828eda1dd88ed7a683965feb395b4",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "amount": "52437.828921",
+      "time": 1793318927,
+      "block": 26301887,
+      "source_row": 179432,
+      "raw_amount": "52437828921",
+      "log_index": 72,
+      "event_order": 72,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "21463.512633512059067316777557375383559792368211165",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "21463.512633512059067316777557375383559792368211165",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "defi_role_unknown"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x6494f59a0a54fe6b683ab99bae011d4d5fe304c4c12d1eb74250efdb93ad3827:68",
+      "tx_hash": "0x6494f59a0a54fe6b683ab99bae011d4d5fe304c4c12d1eb74250efdb93ad3827",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "amount": "388200.000000",
+      "time": 1793319179,
+      "block": 26301908,
+      "source_row": 182929,
+      "raw_amount": "388200000000",
+      "log_index": 68,
+      "event_order": 68,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "158895.51066048380210612062932957528838480031509262",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "158895.51066048380210612062932957528838480031509262",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x80128eedb00072ae688805097366c6edd985fb7b2f2569982f23b87379429db5:164",
+      "tx_hash": "0x80128eedb00072ae688805097366c6edd985fb7b2f2569982f23b87379429db5",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xf13da621d70a6b9af0245ca448419def7834c96c",
+      "amount": "345200.000000",
+      "time": 1793319191,
+      "block": 26301909,
+      "source_row": 182976,
+      "raw_amount": "345200000000",
+      "log_index": 164,
+      "event_order": 164,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "141295.02905718446287231540763670631002172351563621",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "141295.02905718446287231540763670631002172351563621",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xbb5b1d2fd37d7a218696987ac4bbee0cb73d2fe37de551464d07365af8c532bd:697",
+      "tx_hash": "0xbb5b1d2fd37d7a218696987ac4bbee0cb73d2fe37de551464d07365af8c532bd",
+      "asset": "USDT",
+      "src": "0xf13da621d70a6b9af0245ca448419def7834c96c",
+      "dst": "0x559432e18b281731c054cd703d4b49872be4ed53",
+      "amount": "345200.000000",
+      "time": 1793319287,
+      "block": 26301917,
+      "source_row": 184119,
+      "raw_amount": "345200000000",
+      "log_index": 697,
+      "event_order": 697,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "141295.02905718446287231540763670631002172351563621",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x80128eedb00072ae688805097366c6edd985fb7b2f2569982f23b87379429db5:164",
+          "amount": "141295.02905718446287231540763670631002172351563621",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:116",
+      "tx_hash": "0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "amount": "54585.530915",
+      "time": 1793321459,
+      "block": 26302096,
+      "source_row": 212524,
+      "raw_amount": "54585530915",
+      "log_index": 116,
+      "event_order": 116,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "20483.907826678343160971316267776655084089092272010",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "20483.907826678343160971316267776655084089092272010",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:118",
+      "tx_hash": "0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34",
+      "asset": "USDT",
+      "src": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "dst": "0x76e8d5c2fcb95dcd8e72e86022be76eab02c2160",
+      "amount": "10.917106",
+      "time": 1793321459,
+      "block": 26302096,
+      "source_row": 212525,
+      "raw_amount": "10917106",
+      "log_index": 118,
+      "event_order": 118,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4.0967814966626142632746603680229520742482190030983",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:116",
+          "amount": "4.0967814966626142632746603680229520742482190030983",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:119",
+      "tx_hash": "0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34",
+      "asset": "USDT",
+      "src": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "dst": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "amount": "10.917106",
+      "time": 1793321459,
+      "block": 26302096,
+      "source_row": 212526,
+      "raw_amount": "10917106",
+      "log_index": 119,
+      "event_order": 119,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "4.0967814966626142632746603680229520742482190030983",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:116",
+          "amount": "4.0967814966626142632746603680229520742482190030983",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "below_min_tracked_amount"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:121",
+      "tx_hash": "0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34",
+      "asset": "USDT",
+      "src": "0xbeb0009aca35087ce7ccf11637e24dd1aad3bf2a",
+      "dst": "0x111116058b9828cdcdd810c502b925c14f34ca11",
+      "amount": "54563.696703",
+      "time": 1793321459,
+      "block": 26302096,
+      "source_row": 212527,
+      "raw_amount": "54563696703",
+      "log_index": 121,
+      "event_order": 121,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "20475.714263685017932444766947040609179940595834004",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:116",
+          "amount": "20475.714263685017932444766947040609179940595834004",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "unknown_aggregator"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x04bf43a96654095c61f125f3e058c7c2de071ff464b098151d2a14754115a98f:968",
+      "tx_hash": "0x04bf43a96654095c61f125f3e058c7c2de071ff464b098151d2a14754115a98f",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "amount": "349200.000000",
+      "time": 1793322731,
+      "block": 26302202,
+      "source_row": 229998,
+      "raw_amount": "349200000000",
+      "log_index": 968,
+      "event_order": 968,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "129935.53690046280596199500426301986054794940093255",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "129935.53690046280596199500426301986054794940093255",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x0a7fcb5f8f1c91b406707c9c130bb40394478ce9a609e339c8b7ada439d5cb28:1211",
+      "tx_hash": "0x0a7fcb5f8f1c91b406707c9c130bb40394478ce9a609e339c8b7ada439d5cb28",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "amount": "283200.000000",
+      "time": 1793323679,
+      "block": 26302281,
+      "source_row": 242844,
+      "raw_amount": "283200000000",
+      "log_index": 1211,
+      "event_order": 1211,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "102964.16608341811050541703174669987355474754013320",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "102964.16608341811050541703174669987355474754013320",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0x9fa9008e6013ba452e777fe43daa352fc6148413cd65f0a408c72558c6c12b81:435",
+      "tx_hash": "0x9fa9008e6013ba452e777fe43daa352fc6148413cd65f0a408c72558c6c12b81",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xf13da621d70a6b9af0245ca448419def7834c96c",
+      "amount": "689300.000000",
+      "time": 1793323835,
+      "block": 26302294,
+      "source_row": 244789,
+      "raw_amount": "689300000000",
+      "log_index": 435,
+      "event_order": 435,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "250611.58079555121317579081914901208630398121261942",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0x1b623b4349356c6c5699f953c5df9d9a4bc278e598f90f1ef42f385399a07b66:690",
+          "amount": "93787.25593937994260713252400325418963623583131935",
+          "seed_id": "H0008",
+          "hops": 5
+        },
+        {
+          "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:2",
+          "amount": "156824.32485617127056865829514575789666774538130007",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xef3fe2cbb1333e54af3d8d3d06bcdc9f4c174fd5f160a1297687cc3605984bd6:1270",
+      "tx_hash": "0xef3fe2cbb1333e54af3d8d3d06bcdc9f4c174fd5f160a1297687cc3605984bd6",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "amount": "1218000.000000",
+      "time": 1793324027,
+      "block": 26302310,
+      "source_row": 247337,
+      "raw_amount": "1218000000000",
+      "log_index": 1270,
+      "event_order": 1270,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "442833.17192656517865677240348686598160198624252204",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:2",
+          "amount": "442833.17192656517865677240348686598160198624252204",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xdc109262fcc6cff5af39542dd6ae172026bb68dd5406dd10107050cf6635cf76:571",
+      "tx_hash": "0xdc109262fcc6cff5af39542dd6ae172026bb68dd5406dd10107050cf6635cf76",
+      "asset": "USDT",
+      "src": "0xf13da621d70a6b9af0245ca448419def7834c96c",
+      "dst": "0x559432e18b281731c054cd703d4b49872be4ed53",
+      "amount": "689300.000000",
+      "time": 1793324039,
+      "block": 26302311,
+      "source_row": 247669,
+      "raw_amount": "689300000000",
+      "log_index": 571,
+      "event_order": 571,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "250611.58079555121317579081914901208630398121261942",
+      "hops": 6,
+      "parents": [
+        {
+          "event_id": "ethereum:0x9fa9008e6013ba452e777fe43daa352fc6148413cd65f0a408c72558c6c12b81:435",
+          "amount": "93787.25593937994260713252400325418963623583131935",
+          "seed_id": "H0008",
+          "hops": 6
+        },
+        {
+          "event_id": "ethereum:0x9fa9008e6013ba452e777fe43daa352fc6148413cd65f0a408c72558c6c12b81:435",
+          "amount": "156824.32485617127056865829514575789666774538130007",
+          "seed_id": "H0008",
+          "hops": 6
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    },
+    {
+      "event_id": "ethereum:0xa13e855df0217447c758ceab494b401ae4036adeae499dd939b02a7c9006b78e:169",
+      "tx_hash": "0xa13e855df0217447c758ceab494b401ae4036adeae499dd939b02a7c9006b78e",
+      "asset": "USDT",
+      "src": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "dst": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "amount": "406200.000000",
+      "time": 1793327195,
+      "block": 26302572,
+      "source_row": 283365,
+      "raw_amount": "406200000000",
+      "log_index": 169,
+      "event_order": 169,
+      "trace_address": null,
+      "action": "transfer",
+      "business": "",
+      "business_evidence": {},
+      "attributed_amount": "106965.83915526355077456930136737612173026837617789",
+      "hops": 5,
+      "parents": [
+        {
+          "event_id": "ethereum:0xc59188f11b6b7bd18a45b2afc91e787bf66d767dd5b95d01730f3c5c92f1e490:2",
+          "amount": "106965.83915526355077456930136737612173026837617789",
+          "seed_id": "H0008",
+          "hops": 5
+        }
+      ],
+      "reasons": [
+        "service_cex"
+      ],
+      "seed_id": null
+    }
+  ],
+  "endpoints": [
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x290e94a9d14294b1c22bbc5d167343fd91fe91233e89434f20532fe5fe7e8668:31",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "49875000.000000",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x4fa182626c85ca0cdc18ba736930bdbdfbcf5d201d373913317df6ec58d23d61:1",
+      "address": "0x111116058b9828cdcdd810c502b925c14f34ca11",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "100000000.000000",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xfa949551eeec164133714f7658e232bf7eb8140a67d8f5edb95ea41b31b93a72:339",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "49999999.999900000000000199999999999600000000000800",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xe7ae9a1566656317b7857aeda4626762a9fd52bc8e5b2c2a054a9ee1eb192509:77",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000099999999899800000100200399899799599300200400699800",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xaaa5ab3adac987d26640eb3220c64ce54bccc10653bf179a09765c14a391ac5a:429",
+      "address": "0xc4d50263c1e89b65b63c830ff93fadc957064fa4",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "0.000000000000099999998990709100184663125493771185720461947995800",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:1",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000000000000000000000909090899915537274406028413579738052004200",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xa861a556b73df4e084aca07663d63b26eec33136ed7328712a7418361d856f36:1",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "74999999.999900000000000133333333333155554343434593",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:266",
+      "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDC-USDT 4资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "59999.999999487682740138473320860079473460518371745",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:269",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1389999.9999881313168132079652665918411351686756121",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:272",
+      "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "499999.99999573068950115394434050066227883765309788",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:274",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "109999.99999906075169025386775491014570134428368153",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:279",
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 3资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "329999.99999718225507076160326473043710403285104460",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:282",
+      "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "3389999.9999710540748178237426285944902505192880037",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:285",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "99999.999999146137900230788868100132455767530619581",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x152e005f6dcccd941e0a2c7156b955c6baad08a347685bcf5518776dab04f8cc:287",
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V4: Pool Manager资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "4119999.9999648208814895085013657254571776222615267",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:1",
+      "address": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000099999999999866666666666844445656565407",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xe5ccc3a8b32f7c52683390fa75f57cec53394421bd05132400806533e661843a:1",
+      "address": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "14999999.999899000000000000000000000888888888881837",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:333",
+      "address": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000099999999999999999999999111111111118163",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x7b0ad8b5814a048086dab1236284e677e430cac142c84ab6bbbc985da1f282e6:333",
+      "address": "0x0cef320d0c5793ade37964e2661a033771e53cd5",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "4999999.9999000000000000000000000000000000000177778",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x3fd5ec345eaf60faca94c652f5ac5c0dca77b4ef3c355fb12cb8f5108464a0b6:75",
+      "address": "0xa17581a9e3356d9a858b789d68b4d866e593ae94",
+      "reason": "defi_role_unknown",
+      "disposition": "DeFi业务角色不明，待核实",
+      "amount": "28600454.367187",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xf96938d66212617604d88a692ef590a324adc46cf3cd0b90e992ed604d2edfe7:37",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000099999999733747255338540614715246455391397246440430",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb:203",
+      "address": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+      "reason": "defi_role_unknown",
+      "disposition": "DeFi业务角色不明，待核实",
+      "amount": "9999999.9999146137900230788868100132455767530619579",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6:333",
+      "address": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+      "reason": "defi_role_unknown",
+      "disposition": "DeFi业务角色不明，待核实",
+      "amount": "49999999.999573068950115394434050066227883765309789",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:132",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1999999.9999829227580046157773620026491153506123915",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:135",
+      "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "739999.99999368142046170783762394098017267972658488",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:138",
+      "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDC-USDT 4资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "79999.999999316910320184631094480105964614024495666",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:140",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "179999.99999846304822041541996258023842038155511524",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:145",
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 3资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "759999.99999351064804175399539756100666383323270877",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:148",
+      "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "6739999.9999424496944755551697099489275187315637593",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:151",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "139999.99999880459306032310441534018543807454286740",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb7d294873bf18a56ce99115794b8a9a76542791b58456e7a4f94d74f1ae4e41f:153",
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V4: Pool Manager资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "9359999.9999200785074616018380541723978598408659918",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:1",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "4169999.9999643939504396238957997755234055060268362",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:4",
+      "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1919999.9999836058476844311462675225431507365878957",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:6",
+      "address": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "89999.999999231524110207709981290119210190777557608",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:11",
+      "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDC-USDT 4资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "209999.99999820688959048465662301027815711181430108",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:13",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "389999.99999666993781090007658559051657749336941630",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:18",
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 3资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1139999.9999902659720626309930963415099957498490630",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:21",
+      "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "12479999.999893438009948802450738896530479787821321",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:24",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "299999.99999743841370069236660430039736730259185869",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xcb8075f1d07bc56e54e59ccd4477d75b6a7b21f265dabe2ee86beeb3f3b38a9d:26",
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V4: Pool Manager资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "9299999.9999205908247214633647333123183863803476194",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xdae2e1057c9505feffa24bd6cd2007a1caf6fb8a2c1f76a8aa3e677429705c87:272",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.00000000000026625274347980671113454931447921392880267366488699",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:3",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "2719999.9999767749508862774572123236027968768328521",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:6",
+      "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1259999.9999892413375429079397380616689426708858065",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:8",
+      "address": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "59999.999999487682740138473320860079473460518371738",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:13",
+      "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDC-USDT 4资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "159999.99999863382064036926218896021192922804899130",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:15",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "259999.99999777995854060005105706034438499557961086",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:20",
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 3资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "659999.99999436451014152320652946087420806570208912",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:23",
+      "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "7839999.9999330572113780938472590503845321744005737",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:26",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "199999.99999829227580046157773620026491153506123913",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x808f54a951b7fd051600937b45c6c3fb42d59850c6bf459cea8615dfadbcad39:28",
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V4: Pool Manager资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "6839999.9999415958323757859585780490599744990943781",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x86720f9fe0d7f0b42c9405df52d316c58b08456e8c3aad79e6fcd2ce374bac9b:290",
+      "address": "0x0bf9244f5f50d79497f58564ee3ab77ef38e28a8",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "0.0000000000000000000011816526684943252465360340149131100334724171485646",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:10",
+      "address": "0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "179999.99999846304822041541996258023842038155511521",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:15",
+      "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDC-USDT 4资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "479999.99999590146192110778656688063578768414697391",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:18",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "4649999.9999602954123607316823666561591931901738097",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:21",
+      "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "3599999.9999692609644083083992516047684076311023043",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:23",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "779999.99999333987562180015317118103315498673883260",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:28",
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 3资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1589999.9999864235926136695430027921060467037368511",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:31",
+      "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "10679999.999908807527744648251113094146275972270169",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:34",
+      "address": "0xc5af84701f98fa483ece78af83f11b6c38aca71d",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "149999.99999871920685034618330215019868365129592935",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:37",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "1319999.9999887290202830464130589217484161314041783",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2a1979ae32a40c0aaa0df757f6af690857c6c8cb86097cac29316597de9469f6:39",
+      "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V4: Pool Manager资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "6569999.9999439012600451628286341787023439267617054",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x9fa458768e9d2702b7804413a1f195a48c552bcdfbcca85a5a1280f6e18236fd:173",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.0000000000000000000000000000056558788526979777558842311839559691723160165536795",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xe381afda1418de425c021759fefae34c572295ccd2484f9bc4954ba022cb1176:118",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.00000000000000000000000000000000000011311757693310744300837269619037385410309260534559",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x113a6f9e4566b3b5f4b0a97f447ee4f8990cdc4a895a7ce12a76befa98278204:2",
+      "address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: WBTC-USDT 2资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "0.00000000000000000000000000000000000000000000012085211205397671134706816707873549838330625713343",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x965433a271efebbbac4038db86e7d50dc75b84593fc031fed3c7571c715a45d3:859",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000000000000000000000000000000000000000000000000000000055335215034973061565031164970480443456961130860775",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xf45dc247d5ddec1254bf485d27a34bdbbe86af78599a88720e9b4afa2f20acc0:48",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.0000000000000000000000000000000000000000000000000000000000000011067042980607391540311746482192171000414110789034",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x9b0ba65bcf4735e10c4df0aa52873c2f6a5891af6ad66abef6ba17098f0c2515:151",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000026387220348575920019718416241071142465736078305514",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x356689af4cd874ab213edf63d90d87b7b057d8d19a67ddddfb3a374466215a3a:286",
+      "address": "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V2: USDT资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000042411842511937712832419755534604480634621721792758",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x861857e3bc9e1a7bcc8b9d3b0e8f4d0b8cfb53a54ae077060e6eb8f05afb1b37:241",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000014137280765819202917599337498361681172385920218489",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca:535",
+      "address": "0x399740157391a9f1bf4e9921a8834f9bc8f2678e",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070854024642395848749567585346081317231525958233828",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x33e2c987b1f629e2f8fdbe3fa93cdf0f2b75e2da6db3472a30429cbaede935ca:540",
+      "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b",
+      "reason": "business_boundary",
+      "disposition": "进入Uniswap V3: USDT 9资金池／借贷／金库等业务边界，待业务解析",
+      "amount": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000063934331134565311109104502499639913907284071487618",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x9b0406cc9bbfd17609e4bd114a087cb87abbbe25d6b36a1589be2dae2f286fed:472",
+      "address": "0xc4d50263c1e89b65b63c830ff93fadc957064fa4",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000072799075512560739706706620075581197272235956388202",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb3778414af593f5b74feb3bc6f55ff97c08221d3f267c28035501952ba5e8b3e:105",
+      "address": "0x8f10b468b06c6fd214b65f87778827f7d113f996",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000036399537459278187139048517358400232531079626905782",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x8f81807301851a8231228098187e2e99e5e524cafd91a06ffb6d61117e522531:392",
+      "address": "0x8999c5554a983e9b9679ccfab3709830dce75a0b",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000297002182714304792679390366105038353094218",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x2f2ee239d910303c200294c807caa6c9fc54da2dea2ce8a00e616be4ca4f28dc:484",
+      "address": "0xe6eeda550918638529c6cf2ea14f9ea0572d6f88",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "125000.000000",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xf90925cf3c508619edef5d740dfba26dfe292a684707858921f9d6f5a52b135c:208",
+      "address": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "reason": "defi_role_unknown",
+      "disposition": "DeFi业务角色不明，待核实",
+      "amount": "14872.237941535711796230654733106920186064859144259",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x1d0a3dafd6cd84808974d8fccae189ce50dbb005703ee9beac58606464b9cf22:144",
+      "address": "0x8feab81d36e7576107d5de0758c1b839be31b4f6",
+      "reason": "INSUFFICIENT_EVIDENCE",
+      "disposition": "服务商入账，完整日志证据不足",
+      "amount": "9225.1398333447619225006544624855190245970772586348",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x0f32830e5cd5cc820d11760dda01419e718828eda1dd88ed7a683965feb395b4:72",
+      "address": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+      "reason": "defi_role_unknown",
+      "disposition": "DeFi业务角色不明，待核实",
+      "amount": "21463.512633512059067316777557375383559792368211165",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x6494f59a0a54fe6b683ab99bae011d4d5fe304c4c12d1eb74250efdb93ad3827:68",
+      "address": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "reason": "service_cex",
+      "disposition": "进入ByBit Dep: 0xE7801C...0B47f3，待核实处置",
+      "amount": "158895.51066048380210612062932957528838480031509262",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xbb5b1d2fd37d7a218696987ac4bbee0cb73d2fe37de551464d07365af8c532bd:697",
+      "address": "0x559432e18b281731c054cd703d4b49872be4ed53",
+      "reason": "service_cex",
+      "disposition": "进入OKX: Hot Wallet 5，待核实处置",
+      "amount": "141295.02905718446287231540763670631002172351563621",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:118",
+      "address": "0x76e8d5c2fcb95dcd8e72e86022be76eab02c2160",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "4.0967814966626142632746603680229520742482190030983",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:119",
+      "address": "0x724c1cb224a93f352abd6eef79aa1044a1acffd4",
+      "reason": "below_min_tracked_amount",
+      "disposition": "归因金额低于最低追踪门槛 100 枚，后续未展开（非实际留存证明）",
+      "amount": "4.0967814966626142632746603680229520742482190030983",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x52926cdd49635644e1302b5c132168c5f3156f62ec46aafd5877d0d36aae4e34:121",
+      "address": "0x111116058b9828cdcdd810c502b925c14f34ca11",
+      "reason": "unknown_aggregator",
+      "disposition": "同资产转出交易哈希数超过本任务高频阈值，停止展开",
+      "amount": "20475.714263685017932444766947040609179940595834004",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x04bf43a96654095c61f125f3e058c7c2de071ff464b098151d2a14754115a98f:968",
+      "address": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "reason": "service_cex",
+      "disposition": "进入ByBit Dep: 0xE7801C...0B47f3，待核实处置",
+      "amount": "129935.53690046280596199500426301986054794940093255",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x0a7fcb5f8f1c91b406707c9c130bb40394478ce9a609e339c8b7ada439d5cb28:1211",
+      "address": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "reason": "service_cex",
+      "disposition": "进入ByBit Dep: 0xE7801C...0B47f3，待核实处置",
+      "amount": "102964.16608341811050541703174669987355474754013320",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xef3fe2cbb1333e54af3d8d3d06bcdc9f4c174fd5f160a1297687cc3605984bd6:1270",
+      "address": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "reason": "service_cex",
+      "disposition": "进入ByBit Dep: 0xE7801C...0B47f3，待核实处置",
+      "amount": "442833.17192656517865677240348686598160198624252204",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xdc109262fcc6cff5af39542dd6ae172026bb68dd5406dd10107050cf6635cf76:571",
+      "address": "0x559432e18b281731c054cd703d4b49872be4ed53",
+      "reason": "service_cex",
+      "disposition": "进入OKX: Hot Wallet 5，待核实处置",
+      "amount": "93787.25593937994260713252400325418963623583131935",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xdc109262fcc6cff5af39542dd6ae172026bb68dd5406dd10107050cf6635cf76:571",
+      "address": "0x559432e18b281731c054cd703d4b49872be4ed53",
+      "reason": "service_cex",
+      "disposition": "进入OKX: Hot Wallet 5，待核实处置",
+      "amount": "156824.32485617127056865829514575789666774538130007",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xa13e855df0217447c758ceab494b401ae4036adeae499dd939b02a7c9006b78e:169",
+      "address": "0xe7801c6ea017544c40424625f61a47868c0b47f3",
+      "reason": "service_cex",
+      "disposition": "进入ByBit Dep: 0xE7801C...0B47f3，待核实处置",
+      "amount": "106965.83915526355077456930136737612173026837617789",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3:519",
+      "address": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "reason": "window_end_or_no_visible_outgoing",
+      "disposition": "窗口截止或未观察到后续可归因转出",
+      "amount": "915409498.97494772419953842226379973508846493876085",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0xb6d7d3ffcbdd0465e1ab743a8d943218176cac7b15edefa7b7bcd5e853e4266f:429",
+      "address": "0xaa246bf639586a6ba46762d378ce50ca4fc654a0",
+      "reason": "window_end_or_no_visible_outgoing",
+      "disposition": "窗口截止或未观察到后续可归因转出",
+      "amount": "174999872.327520",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x11be88b460501b4652e760c41e08cc1f18575e14b6c6ffbb3383e043c2decf34:288",
+      "address": "0xe3478b0bb1a5084567c319096437924948be1964",
+      "reason": "window_end_or_no_visible_outgoing",
+      "disposition": "窗口截止或未观察到后续可归因转出",
+      "amount": "127.672480",
+      "trigger_event_id": null
+    },
+    {
+      "seed_id": "H0008",
+      "event_id": "ethereum:0x1e6f851d072ae0ad448dca2446552cbb4e76516029b34980d5189e4353aae7a7:132",
+      "address": "0xb171ca86f82070282138352ff7111b494060c8c3",
+      "reason": "window_end_or_no_visible_outgoing",
+      "disposition": "窗口截止或未观察到后续可归因转出",
+      "amount": "29999999.999743841370069236660430039736730259185870",
+      "trigger_event_id": null
+    }
+  ],
+  "cohort": [
+    {
+      "seed_id": "H0002",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xdc93c1cef6ef95be25bd5dc524bce5167a30db05175713533ff216319ef22808",
+      "log_index": "177",
+      "time_utc": "2026-10-29 20:20:35",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xfb3dd1c4640d75268ed29b79d224b71c9b1bb820",
+      "amount": "1016.400000",
+      "raw_amount": "1016400000",
+      "source_row": "751"
+    },
+    {
+      "seed_id": "H0003",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x7c4911a5ba0d731ba918f838506befa8f57dcb90cb493f1daa9e9e45be12bcd3",
+      "log_index": "300",
+      "time_utc": "2026-10-29 20:20:35",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0x98f98a91e65323e90e8b407ccb506e4bfeaaef0d",
+      "amount": "1100.000000",
+      "raw_amount": "1100000000",
+      "source_row": "794"
+    },
+    {
+      "seed_id": "H0004",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xfe691cdd892f027b521b233fd3eaa82489760749dca9eea2ced6c4d291104660",
+      "log_index": "184",
+      "time_utc": "2026-10-29 20:21:59",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0x4dbcd245bcc9aa5a13c23a87e0660606fb005101",
+      "amount": "2966.670000",
+      "raw_amount": "2966670000",
+      "source_row": "2304"
+    },
+    {
+      "seed_id": "H0007",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xca11ebca3ceaf1d1ef52481afb30f118b71accfff91af2148c5fc6ceecfca653",
+      "log_index": "504",
+      "time_utc": "2026-10-29 20:23:11",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0xbd7320fed822773ea6b8435ca5d6d90173b05b17",
+      "amount": "29999.447281",
+      "raw_amount": "29999447281",
+      "source_row": "3768"
+    },
+    {
+      "seed_id": "H0008",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x53bd38b816c23e74134786c29a8c18d792777998a3b9326047b583100e88e2f3",
+      "log_index": "519",
+      "time_utc": "2026-10-29 20:24:23",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "amount": "1615409498.973240",
+      "raw_amount": "1615409498973240",
+      "source_row": "4748"
+    },
+    {
+      "seed_id": "H0011",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xd4e08d3ef0cb02a75922913c61984fbf7fe4bbc4b95324735ef27f908fd6c49c",
+      "log_index": "37",
+      "time_utc": "2026-10-29 20:24:47",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "amount": "55739800.500000",
+      "raw_amount": "55739800500000",
+      "source_row": "5105"
+    },
+    {
+      "seed_id": "H0013",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x8887f938d17fd01abd6469f4c852afa2f1f5d803f23f6b69e235b9765ad68501",
+      "log_index": "65",
+      "time_utc": "2026-10-29 20:25:59",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xa810e21b0db32ae934cef441284f117024cd09d2",
+      "amount": "1350.370000",
+      "raw_amount": "1350370000",
+      "source_row": "6532"
+    },
+    {
+      "seed_id": "H0014",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x0dbe0e4623d0277b8c150d74b638c1cc49489fa1ecef942b67f7472e19e4b8d7",
+      "log_index": "304",
+      "time_utc": "2026-10-29 20:27:23",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0x78f93183e761ebc17c365d395eaf78fc8372b06c",
+      "amount": "1000.400000",
+      "raw_amount": "1000400000",
+      "source_row": "8126"
+    },
+    {
+      "seed_id": "H0018",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x2c0fa6c18245d373aa253d0139c43f80a23563a81756db719e9e971617ece9f3",
+      "log_index": "188",
+      "time_utc": "2026-10-29 20:29:47",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xdb865aa92b7efd31e3ebd263052bbe573fd29ec4",
+      "amount": "1374.400000",
+      "raw_amount": "1374400000",
+      "source_row": "10056"
+    },
+    {
+      "seed_id": "H0019",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xc5d8fede81b858220a72ccca9e5117274ec7d290a8916ffd7de2baa3cc5777b4",
+      "log_index": "189",
+      "time_utc": "2026-10-29 20:29:47",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xac5ce976d180e5e5fe0d2e49d5fed39df1283b5f",
+      "amount": "6219.791455",
+      "raw_amount": "6219791455",
+      "source_row": "10057"
+    },
+    {
+      "seed_id": "H0020",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x60261bff98391f4aa605ee45d5f13e9b4beed60d91cdc0423b8b47e74cb6579a",
+      "log_index": "314",
+      "time_utc": "2026-10-29 20:30:11",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xc1c68a92b1d73642269075d1dc20c81b502ae11a",
+      "amount": "49999.400000",
+      "raw_amount": "49999400000",
+      "source_row": "10319"
+    },
+    {
+      "seed_id": "H0022",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x994e6c2bfd8cc5c0c45ad890b8cf508a9d9cb57239200d639465b2f1d7d07436",
+      "log_index": "291",
+      "time_utc": "2026-10-29 20:31:47",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xecc9655a5f2ab4a204c6e8db6b7f22968beb30a1",
+      "amount": "1180.500000",
+      "raw_amount": "1180500000",
+      "source_row": "11917"
+    },
+    {
+      "seed_id": "H0024",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x889eff254509f22dd2b597de9cd5b03a8a56cd9eb515cc22ebeeea14b81905ab",
+      "log_index": "718",
+      "time_utc": "2026-10-29 20:41:11",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0x6eaf500583254eac2ca0b3c56600d48cc286ed70",
+      "amount": "3015.000000",
+      "raw_amount": "3015000000",
+      "source_row": "22960"
+    },
+    {
+      "seed_id": "H0026",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xc37a50c934d18468faeeef8c7c18d502aa72d5f55e2a3e0c193e98a6bef74010",
+      "log_index": "366",
+      "time_utc": "2026-10-29 20:42:59",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0x024021437811817e044012540460ca6c1cf92372",
+      "amount": "1012.639392",
+      "raw_amount": "1012639392",
+      "source_row": "25418"
+    },
+    {
+      "seed_id": "H0027",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x4b48b003bc17e7e567db3c1cc42e553406bac95c11f0776648fc72f0af1b555a",
+      "log_index": "270",
+      "time_utc": "2026-10-29 20:44:59",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xcf90faa61d1e6afc946c07005b54fcf81ba368c0",
+      "amount": "11103.400000",
+      "raw_amount": "11103400000",
+      "source_row": "27719"
+    },
+    {
+      "seed_id": "H0028",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xb79129fa6fd01b0053852efff9db481e7693d83aa3a3fa417b688de980ec0433",
+      "log_index": "281",
+      "time_utc": "2026-10-29 20:44:59",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xe95b6be43056c2466f38191b9a100e40b9508f9a",
+      "amount": "2825.400000",
+      "raw_amount": "2825400000",
+      "source_row": "27722"
+    },
+    {
+      "seed_id": "H0030",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x31c4c9fe287d54fb9d3b79980477a8c793a11f774b98d0a9a92de1dad888a91d",
+      "log_index": "882",
+      "time_utc": "2026-10-29 21:04:23",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "amount": "3917639.767927",
+      "raw_amount": "3917639767927",
+      "source_row": "44483"
+    },
+    {
+      "seed_id": "H0032",
+      "wallet": "Binance 14",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0x55ba4dabc41b468e580751373ad31acdee6f5ba398682df2c93e5a8340870556",
+      "log_index": "809",
+      "time_utc": "2026-10-29 21:44:11",
+      "from_address": "0x28c6c06298d514db089934071355e5743bf21d60",
+      "first_recipient": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "amount": "200397771.824195",
+      "raw_amount": "200397771824195",
+      "source_row": "75040"
+    },
+    {
+      "seed_id": "H0035",
+      "wallet": "Binance 16",
+      "token": "ethereum:0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "seed_hash": "0xfbc5ca5d32daf94454ecdf04bf620c03ce26e756904688b000acbdff03333428",
+      "log_index": "734",
+      "time_utc": "2026-10-29 23:01:59",
+      "from_address": "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+      "first_recipient": "0xf977814e90da44bfa03b6295a0616a897441acec",
+      "amount": "626392.315000",
+      "raw_amount": "626392315000",
+      "source_row": "132696"
+    }
+  ],
+  "original_sha256": "dcd1a04788c053ab1ab221023c8695ee362c550a403dd7887af5071ffa44d351",
+  "source_task": "20261217T064058Z_e88f9d69"
+}

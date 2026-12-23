@@ -1,84 +1,121 @@
-import { $, $$, escape, number, levelName, table, riskScoreHTML, riskLevelsHTML } from '../dom.js';
-import { request, downloadPath } from '../api.js';
-import { state, datasetContext } from '../state.js';
-import { navigate } from '../navigation.js';
+import { $, $$, escape as e, table, riskScoreHTML, riskLevelsHTML } from '../dom.js';
+import { ctx, scope, api, ASSETS, available, href, addressLink, transferTable, showError, stamp } from '../offline.js';
 
-export function setupQueue(onChoose, onReport) {
-  $('#queue-level-guide').innerHTML=riskLevelsHTML();
-  const pageInput=$('#queue-page-input');
-  const pageCount=q=>Math.ceil(q.total/q.limit);
-  function clearPageError(){
-    $('#queue-page-error').hidden=true;
-    $('#queue-page-error').textContent='';
-    pageInput.removeAttribute('aria-invalid');
-  }
-  function renderPagination(q){
-    const total=pageCount(q),page=total?Math.floor(q.offset/q.limit)+1:0;
-    pageInput.value=String(page);
-    pageInput.max=String(Math.max(1,total));
-    pageInput.disabled=q.loading||!q.result||!total;
-    $('#queue-limit').disabled=q.loading;
-    $('#queue-total-pages').textContent=`共${total.toLocaleString('zh-CN')}页`;
-    $('#queue-prev').disabled=q.loading||!q.result||q.offset===0;
-    $('#queue-next').disabled=q.loading||!q.result||q.offset+q.limit>=q.total;
-    $('#queue-page').textContent=q.loading?`正在读取第${page||1}页`:
-      !q.result?'队列尚未载入':total?`第${page}页，共${total}页；显示第${q.offset+1}至${Math.min(q.offset+q.limit,q.total)}条`:'暂无可展示的队列';
-  }
-  function render(id) {
-    if (id !== state.datasetId) return;
-    const q = datasetContext(id).queue;
-    $('#queue-limit').value = String(q.limit);
-    clearPageError();renderPagination(q);
-    if (!q.result) { $('#queue-table').textContent = q.loading ? '正在读取当前数据集队列…' : '当前队列尚未载入。'; return; }
-    const result = q.result;
-    table('#queue-table', [
-      {label:'风险排名',key:'risk_rank'}, {label:'地址',key:'address_id',mono:true},
-      {label:'综合风险',render:r=>riskScoreHTML(r.overall_risk_score)},
-      {label:'等级',render:r=>escape(levelName(r.risk_level))},
-      {label:'操作',render:(_,i)=>`<div class="queue-actions"><button type="button" data-queue-index="${i}">查看风险 →</button><button type="button" class="text-button" data-report-index="${i}">生成研判</button></div>`}
-    ],result.rows || []);
-    $$('[data-queue-index]',$('#queue-table')).forEach(b=>b.addEventListener('click',()=>{
-      navigate('#risk-scoring'); onChoose(result.rows[Number(b.dataset.queueIndex)].address_id);
-    }));
-    $$('[data-report-index]',$('#queue-table')).forEach(b=>b.addEventListener('click',()=>{
-      onReport(result.rows[Number(b.dataset.reportIndex)].address_id);
-    }));
-    $('#queue-download').href=downloadPath(`/queue/export?limit=${q.limit}&offset=${q.offset}`,id);
-  }
-  async function loadQueue(id=state.datasetId) {
-    const q=datasetContext(id).queue, sequence=++q.sequence;
-    q.loading=true;
-    if(id===state.datasetId) { render(id); $('#queue-table').setAttribute('aria-busy','true'); }
-    try {
-      const result=await request(`/queue?limit=${q.limit}&offset=${q.offset}`,{datasetId:id});
-      if(sequence!==q.sequence)return;
-      q.total=result.total; q.result=result;
-    } catch(error) {
-      if(sequence!==q.sequence)return;
-      q.result=null;
-      if(id===state.datasetId)$('#queue-table').textContent=error.message;
-    } finally {
-      if(sequence===q.sequence){q.loading=false; if(id===state.datasetId){if(q.result)render(id);else renderPagination(q);$('#queue-table').removeAttribute('aria-busy');}}
+import { sessionKey, localRead, localSave } from '../state.js';
+let asset,kind='address', sequence=0, pending;
+const queueKey=()=>sessionKey+':queue:'+ctx.batch_id;
+const pageKey=()=>queueKey()+'/'+kind+(kind==='transfer'?'/'+asset:'');
+const pages = new Map();
+const page=()=> {
+  const k=pageKey();
+  if(!pages.has(k)){
+    const saved=localRead(k);
+    const number=Number.isSafeInteger(saved?.number)&&saved.number>0?saved.number:1;
+    const limit=[10,100,500].includes(saved?.limit)?saved.limit:100;
+    const params={};
+    for(const name of ['q','start','end','min_score','max_score','min_amount','max_amount']){
+      if(saved?.params?.[name]!=null)params[name]=saved.params[name];
     }
+    pages.set(k,{number,limit,params});
   }
-  function jumpToPage(){
-    const q=state.queue;if(q.loading||!q.result||!q.total)return;
-    const text=pageInput.value.trim(),page=Number(text),total=pageCount(q);
-    if(!/^\d+$/.test(text)||!Number.isSafeInteger(page)||page<1||page>total){
-      pageInput.setAttribute('aria-invalid','true');
-      $('#queue-page-error').textContent=`请输入1至${total.toLocaleString('zh-CN')}之间的整数页码。`;
-      $('#queue-page-error').hidden=false;return;
+  return pages.get(k);
+};
+const toTime=v=>v?Date.parse(v+'Z')/1000:undefined;
+function renderForm(){
+  const supported=available(), selector=$('#queue-asset');
+  const saved=localRead(queueKey()+'/asset');
+  asset=supported.includes(saved)?saved:supported[0];
+  selector.closest('label').hidden=kind!=='transfer';
+  selector.innerHTML=ASSETS.map(a=>`<option ${supported.includes(a)?'':'disabled'} value="${a}">${a}${supported.includes(a)?'':' · 未导入'}</option>`).join('');
+  selector.value=asset;
+  selector.onchange=()=>{localSave(queueKey()+'/asset',selector.value);enterQueue();};
+  const transfer=kind==='transfer', p=page(), form=$('#queue-filters');
+  $$('[data-kind]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.kind===kind)));
+  $('#queue-level-guide').innerHTML=transfer?'':riskLevelsHTML();
+  $('#queue-limit').value=p.limit;
+  form.innerHTML=`<label class="grow">${transfer?'地址或交易哈希':'完整地址'}<input name="q" type="search" placeholder="0x…" autocomplete="off"></label>
+    <label>最低分<input type="number" name="min_score" min="0" max="100" step="any" placeholder="0"></label>
+    <label>最高分<input type="number" name="max_score" min="0" max="100" step="any" placeholder="100"></label>
+    ${transfer?`<label>起始（UTC）<input type="datetime-local" step="1" name="start"></label><label>截止（UTC）<input type="datetime-local" step="1" name="end"></label>
+      <label>最低金额<input type="number" name="min_amount" min="0" step="any"></label><label>最高金额<input type="number" name="max_amount" min="0" step="any"></label>`:
+      ''}
+    <button class="primary">筛选</button><button class="text-button" type="reset">重置</button>`;
+  for(const [k,v] of Object.entries(p.params)){
+    if(form.elements[k])form.elements[k].value=['start','end'].includes(k)?stamp(v).replace(' ','T'):v;
+  }
+}
+export async function reloadQueue(number=page().number) {
+  const n=++sequence, p=page(), storageKey=pageKey(), offset=(number-1)*p.limit;
+  pending?.abort();pending=new AbortController();
+  const params={...scope(kind==='transfer'?asset:null),kind,...p.params,limit:p.limit,offset};
+  const el=$('#queue-table'), input=$('#queue-page-input'), err=$('#queue-page-error');
+  err.hidden=true;
+  for(const id of ['#queue-prev','#queue-next','#queue-page-input'])$(id).disabled=true;
+  $('#queue-info').textContent='正在读取调查队列…';
+  $('#queue-download').removeAttribute('href');
+  el.setAttribute('aria-busy','true');el.replaceChildren();
+  try{
+    const data=await api('queue',params,undefined,pending.signal);
+    if(n!==sequence||storageKey!==pageKey())return;
+    const pages=Math.ceil(data.total/p.limit);
+    if(number>Math.max(1,pages))return reloadQueue(1);
+    p.number=number;localSave(storageKey,p);
+    const address=kind==='address';
+    $('#queue-info').textContent=`共 ${data.total.toLocaleString('zh-CN')} ${address?'个地址 · 综合分跨币种保持一致':'笔 '+asset+' 转移 · 按单笔规则分排序'}`;
+    if(address)table(el,[
+      {label:'全批次排名',render:(r,i)=>r.overall_rank??(offset+i+1)},{label:'地址',render:r=>addressLink(r.address)},
+      {label:'综合分',render:r=>riskScoreHTML(r.score)},
+      {label:'等级',render:r=>`<span class="risk-badge ${r.score>=80?'CRITICAL':r.score>=60?'HIGH':r.score>=30?'MEDIUM':'LOW'}">${e(r.level)}</span>`},
+      ...ASSETS.map(symbol=>({label:symbol+' 转入 / 转出',render:r=>{
+        const a=r.activity?.[symbol];
+        return available().includes(symbol)?e(a?.in_count??0)+' / '+e(a?.out_count??0):'未导入';
+      }})),
+      {label:'标签',render:r=>(r.risk_label?'<span class="risk-badge HIGH">风险标签</span> ':'')+e(r.label?.entity_name||r.label?.label||(r.risk_label?'':'—'))},
+      {label:'操作',render:r=>`<button class="text-button" data-address="${e(r.address)}">查看风险 →</button>`}
+    ],data.items);
+    else transferTable(el,data.items,asset);
+    input.value=pages?number:0; input.max=pages;input.disabled=pages<=1;
+    $('#queue-total-pages').textContent='共'+pages+'页';
+    $('#queue-page').textContent='第'+input.value+'页，共'+pages+'页';
+    $('#queue-prev').disabled=number<=1;
+    $('#queue-next').disabled=number>=pages;
+    $('#queue-download').href=href('queue/export',params);
+    el.scrollLeft=0;el.scrollTop=0;
+  }catch(error){
+    if(n!==sequence||storageKey!==pageKey())return;
+    $('#queue-info').textContent='暂时无法获取队列，请检查筛选条件后重试。';showError(err,error);
+  }finally{if(n===sequence)el.removeAttribute('aria-busy');}
+}
+export function enterQueue(){
+  kind=localRead(queueKey())==='transfer'?'transfer':'address';
+  renderForm();
+  return reloadQueue();
+}
+export function setupQueue(){
+  $$('[data-kind]').forEach(b=>b.onclick=()=>{kind=b.dataset.kind;localSave(queueKey(),kind);enterQueue();});
+  const form=$('#queue-filters');
+  form.onsubmit=event=>{
+    event.preventDefault();
+    const params=Object.fromEntries(new FormData(form));
+    if(kind==='transfer') {params.start=toTime(params.start);params.end=toTime(params.end);}
+    for(const [a,b] of [['min_score','max_score'],['min_amount','max_amount'],['start','end']]){
+      if(params[a]!==''&&params[b]!==''&&+params[a]>+params[b])return showError($('#queue-page-error'),Error('下限不能大于上限。'));
     }
-    clearPageError();
-    const offset=(page-1)*q.limit;
-    if(offset===q.offset){pageInput.value=String(page);return;}
-    q.offset=offset;loadQueue();
+    params.q=params.q.trim();
+    page().params=params;reloadQueue(1);
+  };
+  form.onreset=event=>{event.preventDefault();page().params={};renderForm();reloadQueue(1);};
+  $('#queue-limit').onchange=event=>{page().limit=+event.target.value;reloadQueue(1);};
+  $('#queue-prev').onclick=()=>reloadQueue(page().number-1);
+  $('#queue-next').onclick=()=>reloadQueue(page().number+1);
+  const input=$('#queue-page-input');
+  function jump(event){
+    event.preventDefault();
+    const value=input.valueAsNumber;
+    if(!Number.isSafeInteger(value)||value<1||value>+input.max){
+      showError($('#queue-page-error'),Error('请输入 1 至 '+input.max+' 之间的整数页码。'));input.value=page().number;
+    }else if(value!==page().number)reloadQueue(value);
   }
-  $('#queue-page-form').addEventListener('submit',event=>{event.preventDefault();jumpToPage();});
-  pageInput.addEventListener('change',jumpToPage);
-  pageInput.addEventListener('input',clearPageError);
-  $('#queue-limit').addEventListener('change',()=>{const q=state.queue;q.limit=Number($('#queue-limit').value);q.offset=0;loadQueue();});
-  $('#queue-prev').addEventListener('click',()=>{state.queue.offset=Math.max(0,state.queue.offset-state.queue.limit);loadQueue();});
-  $('#queue-next').addEventListener('click',()=>{state.queue.offset+=state.queue.limit;loadQueue();});
-  return {enter(){if(!state.queue.result&&!state.queue.loading)loadQueue();else render(state.datasetId);},reload(){loadQueue();},render(){render(state.datasetId);}};
+  $('#queue-page-form').onsubmit=jump;
+  input.onchange=jump;
 }

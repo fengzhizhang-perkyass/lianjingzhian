@@ -1,0 +1,26 @@
+{
+  "_comment": "算法默认规则。后端可将同样字段放入配置中心；算法结果应保存本配置快照。",
+  "rule_version": "labels9-structured-policy-20261217",
+  "trace": {
+    "max_hops": null,
+    "min_tracked_amount": "0",
+    "max_outgoing_per_node": 200,
+    "supernode_tx_threshold": 3000
+  },
+  "sp_relay": {
+    "_comment": "仅明确 dex_router 可在完整证据支持下做同交易、同资产中继；交易结束清理剩余受限预算。业务停止规则见 labels.py。",
+    "enabled": true,
+    "max_tx_edges": 10000,
+    "max_tx_steps": 100
+  },
+  "arithmetic": {
+    "precision": 50,
+    "absolute_tolerance": "1e-30"
+  },
+  "resources": {
+    "max_input_rows": 10000000,
+    "max_tracked_events": 2000000,
+    "max_seeds": 1000,
+    "max_logs_per_transaction": 100000
+  }
+}

@@ -1,0 +1,1364 @@
+{
+  "task": "以太坊短窗口地址风险排序，弱标注钓鱼角色与活动背景样本对照",
+  "model_id": "0ca6d3953ae450615ab85a67e4aeaf1e9487f974a9ca96edf8794a53a5bd2a30",
+  "schema": [
+    {
+      "name": "USDT · 数据覆盖",
+      "key": "USDT_available",
+      "group": 0
+    },
+    {
+      "name": "USDT · 观察时长（小时）",
+      "key": "USDT_window",
+      "group": 0
+    },
+    {
+      "name": "USDT · 转入笔数",
+      "key": "USDT_in_n",
+      "group": 0
+    },
+    {
+      "name": "USDT · 转出笔数",
+      "key": "USDT_out_n",
+      "group": 0
+    },
+    {
+      "name": "USDT · 零金额记录数",
+      "key": "USDT_zero",
+      "group": 0
+    },
+    {
+      "name": "USDT · 零金额占比",
+      "key": "USDT_zero_rate",
+      "group": 0
+    },
+    {
+      "name": "USDT · 转入合计",
+      "key": "USDT_in_value",
+      "group": 0
+    },
+    {
+      "name": "USDT · 转出合计",
+      "key": "USDT_out_value",
+      "group": 0
+    },
+    {
+      "name": "USDT · 最大转入",
+      "key": "USDT_in_max",
+      "group": 0
+    },
+    {
+      "name": "USDT · 最大转出",
+      "key": "USDT_out_max",
+      "group": 0
+    },
+    {
+      "name": "USDT · 单笔金额中位数",
+      "key": "USDT_median",
+      "group": 0
+    },
+    {
+      "name": "USDT · 活跃跨度（秒）",
+      "key": "USDT_span",
+      "group": 0
+    },
+    {
+      "name": "USDT · 平均间隔（秒）",
+      "key": "USDT_gap",
+      "group": 0
+    },
+    {
+      "name": "USDT · 每小时笔数",
+      "key": "USDT_rate",
+      "group": 0
+    },
+    {
+      "name": "USDT · 上游对手数",
+      "key": "USDT_in_peers",
+      "group": 2
+    },
+    {
+      "name": "USDT · 下游对手数",
+      "key": "USDT_out_peers",
+      "group": 2
+    },
+    {
+      "name": "USDT · 最大上游笔数占比",
+      "key": "USDT_in_concentration",
+      "group": 2
+    },
+    {
+      "name": "USDT · 最大下游笔数占比",
+      "key": "USDT_out_concentration",
+      "group": 2
+    },
+    {
+      "name": "USDT · 上游交易次数对数差",
+      "key": "USDT_in_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 下游交易次数对数差",
+      "key": "USDT_out_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 上游金额中位数对数差",
+      "key": "USDT_in_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 下游金额中位数对数差",
+      "key": "USDT_out_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 上游活跃跨度对数差",
+      "key": "USDT_in_span_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 下游活跃跨度对数差",
+      "key": "USDT_out_span_delta",
+      "group": 1
+    },
+    {
+      "name": "USDT · 转出笔数占比",
+      "key": "USDT_send_fraction",
+      "group": 2
+    },
+    {
+      "name": "USDT · 转出金额占比",
+      "key": "USDT_value_fraction",
+      "group": 2
+    },
+    {
+      "name": "USDT · 双向交易对手数",
+      "key": "USDT_reciprocal",
+      "group": 2
+    },
+    {
+      "name": "USDT · 自转笔数",
+      "key": "USDT_self",
+      "group": 2
+    },
+    {
+      "name": "USDT · 短时连续转出笔数",
+      "key": "USDT_rapid",
+      "group": 2
+    },
+    {
+      "name": "USDT · 多方短时转入笔数",
+      "key": "USDT_burst",
+      "group": 2
+    },
+    {
+      "name": "USDT · 最大额相对典型金额（对数）",
+      "key": "USDT_relative_max",
+      "group": 0
+    },
+    {
+      "name": "USDT · 微额交易占比",
+      "key": "USDT_dust_rate",
+      "group": 0
+    },
+    {
+      "name": "USDT · 同类最大入账分位",
+      "key": "USDT_in_percentile",
+      "group": 1
+    },
+    {
+      "name": "USDT · 同类最大出账分位",
+      "key": "USDT_out_percentile",
+      "group": 1
+    },
+    {
+      "name": "USDT · 入账相对同类高位倍数（对数）",
+      "key": "USDT_in_excess",
+      "group": 1
+    },
+    {
+      "name": "USDT · 出账相对同类高位倍数（对数）",
+      "key": "USDT_out_excess",
+      "group": 1
+    },
+    {
+      "name": "USDT · 同类交易笔数稳健偏离",
+      "key": "USDT_volume_mad",
+      "group": 1
+    },
+    {
+      "name": "USDT · 显著入账至首次转出秒数",
+      "key": "USDT_first_delay",
+      "group": 2
+    },
+    {
+      "name": "USDT · 5 分钟最大短时流转比例",
+      "key": "USDT_ratio300",
+      "group": 2
+    },
+    {
+      "name": "USDT · 5 分钟最大短时过账量（对数）",
+      "key": "USDT_volume300",
+      "group": 2
+    },
+    {
+      "name": "USDT · 5 分钟最大窗口转出笔数",
+      "key": "USDT_burst300",
+      "group": 2
+    },
+    {
+      "name": "USDT · 5 分钟最大窗口转入笔数",
+      "key": "USDT_collection300",
+      "group": 2
+    },
+    {
+      "name": "USDT · 15 分钟最大短时流转比例",
+      "key": "USDT_ratio900",
+      "group": 2
+    },
+    {
+      "name": "USDT · 15 分钟最大短时过账量（对数）",
+      "key": "USDT_volume900",
+      "group": 2
+    },
+    {
+      "name": "USDT · 15 分钟最大窗口转出笔数",
+      "key": "USDT_burst900",
+      "group": 2
+    },
+    {
+      "name": "USDT · 15 分钟最大窗口转入笔数",
+      "key": "USDT_collection900",
+      "group": 2
+    },
+    {
+      "name": "USDT · 60 分钟最大短时流转比例",
+      "key": "USDT_ratio3600",
+      "group": 2
+    },
+    {
+      "name": "USDT · 60 分钟最大短时过账量（对数）",
+      "key": "USDT_volume3600",
+      "group": 2
+    },
+    {
+      "name": "USDT · 60 分钟最大窗口转出笔数",
+      "key": "USDT_burst3600",
+      "group": 2
+    },
+    {
+      "name": "USDT · 60 分钟最大窗口转入笔数",
+      "key": "USDT_collection3600",
+      "group": 2
+    },
+    {
+      "name": "USDC · 数据覆盖",
+      "key": "USDC_available",
+      "group": 0
+    },
+    {
+      "name": "USDC · 观察时长（小时）",
+      "key": "USDC_window",
+      "group": 0
+    },
+    {
+      "name": "USDC · 转入笔数",
+      "key": "USDC_in_n",
+      "group": 0
+    },
+    {
+      "name": "USDC · 转出笔数",
+      "key": "USDC_out_n",
+      "group": 0
+    },
+    {
+      "name": "USDC · 零金额记录数",
+      "key": "USDC_zero",
+      "group": 0
+    },
+    {
+      "name": "USDC · 零金额占比",
+      "key": "USDC_zero_rate",
+      "group": 0
+    },
+    {
+      "name": "USDC · 转入合计",
+      "key": "USDC_in_value",
+      "group": 0
+    },
+    {
+      "name": "USDC · 转出合计",
+      "key": "USDC_out_value",
+      "group": 0
+    },
+    {
+      "name": "USDC · 最大转入",
+      "key": "USDC_in_max",
+      "group": 0
+    },
+    {
+      "name": "USDC · 最大转出",
+      "key": "USDC_out_max",
+      "group": 0
+    },
+    {
+      "name": "USDC · 单笔金额中位数",
+      "key": "USDC_median",
+      "group": 0
+    },
+    {
+      "name": "USDC · 活跃跨度（秒）",
+      "key": "USDC_span",
+      "group": 0
+    },
+    {
+      "name": "USDC · 平均间隔（秒）",
+      "key": "USDC_gap",
+      "group": 0
+    },
+    {
+      "name": "USDC · 每小时笔数",
+      "key": "USDC_rate",
+      "group": 0
+    },
+    {
+      "name": "USDC · 上游对手数",
+      "key": "USDC_in_peers",
+      "group": 2
+    },
+    {
+      "name": "USDC · 下游对手数",
+      "key": "USDC_out_peers",
+      "group": 2
+    },
+    {
+      "name": "USDC · 最大上游笔数占比",
+      "key": "USDC_in_concentration",
+      "group": 2
+    },
+    {
+      "name": "USDC · 最大下游笔数占比",
+      "key": "USDC_out_concentration",
+      "group": 2
+    },
+    {
+      "name": "USDC · 上游交易次数对数差",
+      "key": "USDC_in_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 下游交易次数对数差",
+      "key": "USDC_out_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 上游金额中位数对数差",
+      "key": "USDC_in_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 下游金额中位数对数差",
+      "key": "USDC_out_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 上游活跃跨度对数差",
+      "key": "USDC_in_span_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 下游活跃跨度对数差",
+      "key": "USDC_out_span_delta",
+      "group": 1
+    },
+    {
+      "name": "USDC · 转出笔数占比",
+      "key": "USDC_send_fraction",
+      "group": 2
+    },
+    {
+      "name": "USDC · 转出金额占比",
+      "key": "USDC_value_fraction",
+      "group": 2
+    },
+    {
+      "name": "USDC · 双向交易对手数",
+      "key": "USDC_reciprocal",
+      "group": 2
+    },
+    {
+      "name": "USDC · 自转笔数",
+      "key": "USDC_self",
+      "group": 2
+    },
+    {
+      "name": "USDC · 短时连续转出笔数",
+      "key": "USDC_rapid",
+      "group": 2
+    },
+    {
+      "name": "USDC · 多方短时转入笔数",
+      "key": "USDC_burst",
+      "group": 2
+    },
+    {
+      "name": "USDC · 最大额相对典型金额（对数）",
+      "key": "USDC_relative_max",
+      "group": 0
+    },
+    {
+      "name": "USDC · 微额交易占比",
+      "key": "USDC_dust_rate",
+      "group": 0
+    },
+    {
+      "name": "USDC · 同类最大入账分位",
+      "key": "USDC_in_percentile",
+      "group": 1
+    },
+    {
+      "name": "USDC · 同类最大出账分位",
+      "key": "USDC_out_percentile",
+      "group": 1
+    },
+    {
+      "name": "USDC · 入账相对同类高位倍数（对数）",
+      "key": "USDC_in_excess",
+      "group": 1
+    },
+    {
+      "name": "USDC · 出账相对同类高位倍数（对数）",
+      "key": "USDC_out_excess",
+      "group": 1
+    },
+    {
+      "name": "USDC · 同类交易笔数稳健偏离",
+      "key": "USDC_volume_mad",
+      "group": 1
+    },
+    {
+      "name": "USDC · 显著入账至首次转出秒数",
+      "key": "USDC_first_delay",
+      "group": 2
+    },
+    {
+      "name": "USDC · 5 分钟最大短时流转比例",
+      "key": "USDC_ratio300",
+      "group": 2
+    },
+    {
+      "name": "USDC · 5 分钟最大短时过账量（对数）",
+      "key": "USDC_volume300",
+      "group": 2
+    },
+    {
+      "name": "USDC · 5 分钟最大窗口转出笔数",
+      "key": "USDC_burst300",
+      "group": 2
+    },
+    {
+      "name": "USDC · 5 分钟最大窗口转入笔数",
+      "key": "USDC_collection300",
+      "group": 2
+    },
+    {
+      "name": "USDC · 15 分钟最大短时流转比例",
+      "key": "USDC_ratio900",
+      "group": 2
+    },
+    {
+      "name": "USDC · 15 分钟最大短时过账量（对数）",
+      "key": "USDC_volume900",
+      "group": 2
+    },
+    {
+      "name": "USDC · 15 分钟最大窗口转出笔数",
+      "key": "USDC_burst900",
+      "group": 2
+    },
+    {
+      "name": "USDC · 15 分钟最大窗口转入笔数",
+      "key": "USDC_collection900",
+      "group": 2
+    },
+    {
+      "name": "USDC · 60 分钟最大短时流转比例",
+      "key": "USDC_ratio3600",
+      "group": 2
+    },
+    {
+      "name": "USDC · 60 分钟最大短时过账量（对数）",
+      "key": "USDC_volume3600",
+      "group": 2
+    },
+    {
+      "name": "USDC · 60 分钟最大窗口转出笔数",
+      "key": "USDC_burst3600",
+      "group": 2
+    },
+    {
+      "name": "USDC · 60 分钟最大窗口转入笔数",
+      "key": "USDC_collection3600",
+      "group": 2
+    },
+    {
+      "name": "ETH · 数据覆盖",
+      "key": "ETH_available",
+      "group": 0
+    },
+    {
+      "name": "ETH · 观察时长（小时）",
+      "key": "ETH_window",
+      "group": 0
+    },
+    {
+      "name": "ETH · 转入笔数",
+      "key": "ETH_in_n",
+      "group": 0
+    },
+    {
+      "name": "ETH · 转出笔数",
+      "key": "ETH_out_n",
+      "group": 0
+    },
+    {
+      "name": "ETH · 零金额记录数",
+      "key": "ETH_zero",
+      "group": 0
+    },
+    {
+      "name": "ETH · 零金额占比",
+      "key": "ETH_zero_rate",
+      "group": 0
+    },
+    {
+      "name": "ETH · 转入合计",
+      "key": "ETH_in_value",
+      "group": 0
+    },
+    {
+      "name": "ETH · 转出合计",
+      "key": "ETH_out_value",
+      "group": 0
+    },
+    {
+      "name": "ETH · 最大转入",
+      "key": "ETH_in_max",
+      "group": 0
+    },
+    {
+      "name": "ETH · 最大转出",
+      "key": "ETH_out_max",
+      "group": 0
+    },
+    {
+      "name": "ETH · 单笔金额中位数",
+      "key": "ETH_median",
+      "group": 0
+    },
+    {
+      "name": "ETH · 活跃跨度（秒）",
+      "key": "ETH_span",
+      "group": 0
+    },
+    {
+      "name": "ETH · 平均间隔（秒）",
+      "key": "ETH_gap",
+      "group": 0
+    },
+    {
+      "name": "ETH · 每小时笔数",
+      "key": "ETH_rate",
+      "group": 0
+    },
+    {
+      "name": "ETH · 上游对手数",
+      "key": "ETH_in_peers",
+      "group": 2
+    },
+    {
+      "name": "ETH · 下游对手数",
+      "key": "ETH_out_peers",
+      "group": 2
+    },
+    {
+      "name": "ETH · 最大上游笔数占比",
+      "key": "ETH_in_concentration",
+      "group": 2
+    },
+    {
+      "name": "ETH · 最大下游笔数占比",
+      "key": "ETH_out_concentration",
+      "group": 2
+    },
+    {
+      "name": "ETH · 上游交易次数对数差",
+      "key": "ETH_in_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 下游交易次数对数差",
+      "key": "ETH_out_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 上游金额中位数对数差",
+      "key": "ETH_in_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 下游金额中位数对数差",
+      "key": "ETH_out_amt_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 上游活跃跨度对数差",
+      "key": "ETH_in_span_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 下游活跃跨度对数差",
+      "key": "ETH_out_span_delta",
+      "group": 1
+    },
+    {
+      "name": "ETH · 转出笔数占比",
+      "key": "ETH_send_fraction",
+      "group": 2
+    },
+    {
+      "name": "ETH · 转出金额占比",
+      "key": "ETH_value_fraction",
+      "group": 2
+    },
+    {
+      "name": "ETH · 双向交易对手数",
+      "key": "ETH_reciprocal",
+      "group": 2
+    },
+    {
+      "name": "ETH · 自转笔数",
+      "key": "ETH_self",
+      "group": 2
+    },
+    {
+      "name": "ETH · 短时连续转出笔数",
+      "key": "ETH_rapid",
+      "group": 2
+    },
+    {
+      "name": "ETH · 多方短时转入笔数",
+      "key": "ETH_burst",
+      "group": 2
+    },
+    {
+      "name": "ETH · 最大额相对典型金额（对数）",
+      "key": "ETH_relative_max",
+      "group": 0
+    },
+    {
+      "name": "ETH · 微额交易占比",
+      "key": "ETH_dust_rate",
+      "group": 0
+    },
+    {
+      "name": "ETH · 同类最大入账分位",
+      "key": "ETH_in_percentile",
+      "group": 1
+    },
+    {
+      "name": "ETH · 同类最大出账分位",
+      "key": "ETH_out_percentile",
+      "group": 1
+    },
+    {
+      "name": "ETH · 入账相对同类高位倍数（对数）",
+      "key": "ETH_in_excess",
+      "group": 1
+    },
+    {
+      "name": "ETH · 出账相对同类高位倍数（对数）",
+      "key": "ETH_out_excess",
+      "group": 1
+    },
+    {
+      "name": "ETH · 同类交易笔数稳健偏离",
+      "key": "ETH_volume_mad",
+      "group": 1
+    },
+    {
+      "name": "ETH · 显著入账至首次转出秒数",
+      "key": "ETH_first_delay",
+      "group": 2
+    },
+    {
+      "name": "ETH · 5 分钟最大短时流转比例",
+      "key": "ETH_ratio300",
+      "group": 2
+    },
+    {
+      "name": "ETH · 5 分钟最大短时过账量（对数）",
+      "key": "ETH_volume300",
+      "group": 2
+    },
+    {
+      "name": "ETH · 5 分钟最大窗口转出笔数",
+      "key": "ETH_burst300",
+      "group": 2
+    },
+    {
+      "name": "ETH · 5 分钟最大窗口转入笔数",
+      "key": "ETH_collection300",
+      "group": 2
+    },
+    {
+      "name": "ETH · 15 分钟最大短时流转比例",
+      "key": "ETH_ratio900",
+      "group": 2
+    },
+    {
+      "name": "ETH · 15 分钟最大短时过账量（对数）",
+      "key": "ETH_volume900",
+      "group": 2
+    },
+    {
+      "name": "ETH · 15 分钟最大窗口转出笔数",
+      "key": "ETH_burst900",
+      "group": 2
+    },
+    {
+      "name": "ETH · 15 分钟最大窗口转入笔数",
+      "key": "ETH_collection900",
+      "group": 2
+    },
+    {
+      "name": "ETH · 60 分钟最大短时流转比例",
+      "key": "ETH_ratio3600",
+      "group": 2
+    },
+    {
+      "name": "ETH · 60 分钟最大短时过账量（对数）",
+      "key": "ETH_volume3600",
+      "group": 2
+    },
+    {
+      "name": "ETH · 60 分钟最大窗口转出笔数",
+      "key": "ETH_burst3600",
+      "group": 2
+    },
+    {
+      "name": "ETH · 60 分钟最大窗口转入笔数",
+      "key": "ETH_collection3600",
+      "group": 2
+    },
+    {
+      "name": "USDT / USDC · 共用对手占比",
+      "key": "cross_0_1",
+      "group": 2
+    },
+    {
+      "name": "USDT / ETH · 共用对手占比",
+      "key": "cross_0_2",
+      "group": 2
+    },
+    {
+      "name": "USDC / ETH · 共用对手占比",
+      "key": "cross_1_2",
+      "group": 2
+    }
+  ],
+  "confidence_baseline": 0.0345672799796613,
+  "reference_scope": "无监督统计分位按本批次同币种、角色及活跃度建立，整个离线观察窗共享无标签交易图。标签只参与样本分层与业务角色分组。",
+  "extra_background": {
+    "old_train": 40558,
+    "large": 1200,
+    "single": 1500,
+    "service": 203
+  },
+  "seed": 20261222,
+  "config": {
+    "objective": "binary",
+    "metric": "average_precision",
+    "learning_rate": 0.055,
+    "num_threads": 3,
+    "seed": 20261222,
+    "lambda_l2": 4,
+    "min_data_in_leaf": 30,
+    "feature_fraction": 0.85,
+    "verbosity": -1,
+    "deterministic": true,
+    "force_col_wise": true,
+    "device_type": "cpu"
+  },
+  "candidates": [
+    {
+      "leaves": 15,
+      "validation_ap": 0.7186312066283332,
+      "trees": 190
+    },
+    {
+      "leaves": 31,
+      "validation_ap": 0.7186042934408285,
+      "trees": 63
+    }
+  ],
+  "selected_trees": 190,
+  "threshold": 0.30961432590371174,
+  "threshold_source": "max validation F1",
+  "selection": "validation AP",
+  "strata": {
+    "10": {
+      "positives": 578,
+      "background": 6936,
+      "available_background": 65585
+    },
+    "11": {
+      "positives": 1040,
+      "background": 12480,
+      "available_background": 75902
+    },
+    "12": {
+      "positives": 978,
+      "background": 11736,
+      "available_background": 27531
+    },
+    "13": {
+      "positives": 306,
+      "background": 3672,
+      "available_background": 6423
+    },
+    "14": {
+      "positives": 26,
+      "background": 312,
+      "available_background": 1005
+    },
+    "15": {
+      "positives": 8,
+      "background": 96,
+      "available_background": 185
+    },
+    "20": {
+      "positives": 118,
+      "background": 1416,
+      "available_background": 51548
+    },
+    "21": {
+      "positives": 261,
+      "background": 3132,
+      "available_background": 63589
+    },
+    "22": {
+      "positives": 193,
+      "background": 2316,
+      "available_background": 21007
+    },
+    "23": {
+      "positives": 50,
+      "background": 600,
+      "available_background": 4455
+    },
+    "24": {
+      "positives": 7,
+      "background": 84,
+      "available_background": 700
+    },
+    "25": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 243
+    },
+    "31": {
+      "positives": 33,
+      "background": 396,
+      "available_background": 3091
+    },
+    "32": {
+      "positives": 122,
+      "background": 1464,
+      "available_background": 5144
+    },
+    "33": {
+      "positives": 105,
+      "background": 1260,
+      "available_background": 1944
+    },
+    "34": {
+      "positives": 20,
+      "background": 240,
+      "available_background": 490
+    },
+    "35": {
+      "positives": 6,
+      "background": 72,
+      "available_background": 185
+    },
+    "40": {
+      "positives": 12,
+      "background": 144,
+      "available_background": 194050
+    },
+    "41": {
+      "positives": 102,
+      "background": 1224,
+      "available_background": 208104
+    },
+    "42": {
+      "positives": 59,
+      "background": 708,
+      "available_background": 59300
+    },
+    "43": {
+      "positives": 18,
+      "background": 216,
+      "available_background": 15838
+    },
+    "44": {
+      "positives": 2,
+      "background": 60,
+      "available_background": 3095
+    },
+    "45": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 1418
+    },
+    "51": {
+      "positives": 5,
+      "background": 60,
+      "available_background": 90142
+    },
+    "52": {
+      "positives": 60,
+      "background": 720,
+      "available_background": 51137
+    },
+    "53": {
+      "positives": 36,
+      "background": 432,
+      "available_background": 9345
+    },
+    "54": {
+      "positives": 16,
+      "background": 192,
+      "available_background": 1625
+    },
+    "55": {
+      "positives": 2,
+      "background": 60,
+      "available_background": 359
+    },
+    "61": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 66743
+    },
+    "62": {
+      "positives": 24,
+      "background": 288,
+      "available_background": 36240
+    },
+    "63": {
+      "positives": 12,
+      "background": 144,
+      "available_background": 6826
+    },
+    "64": {
+      "positives": 3,
+      "background": 60,
+      "available_background": 1110
+    },
+    "65": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 270
+    },
+    "71": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 645
+    },
+    "72": {
+      "positives": 14,
+      "background": 168,
+      "available_background": 4581
+    },
+    "73": {
+      "positives": 39,
+      "background": 468,
+      "available_background": 3727
+    },
+    "74": {
+      "positives": 13,
+      "background": 156,
+      "available_background": 1407
+    },
+    "75": {
+      "positives": 3,
+      "background": 60,
+      "available_background": 1398
+    },
+    "110": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 383
+    },
+    "111": {
+      "positives": 2,
+      "background": 60,
+      "available_background": 1660
+    },
+    "112": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 656
+    },
+    "113": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 201
+    },
+    "114": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 66
+    },
+    "115": {
+      "positives": 0,
+      "background": 46,
+      "available_background": 46
+    },
+    "120": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 354
+    },
+    "121": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 1918
+    },
+    "122": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 774
+    },
+    "123": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 298
+    },
+    "124": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 134
+    },
+    "125": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 106
+    },
+    "131": {
+      "positives": 0,
+      "background": 57,
+      "available_background": 57
+    },
+    "132": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 231
+    },
+    "133": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 131
+    },
+    "134": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 74
+    },
+    "135": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 86
+    },
+    "140": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 467
+    },
+    "141": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 1169
+    },
+    "142": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 521
+    },
+    "143": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 291
+    },
+    "144": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 125
+    },
+    "145": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 151
+    },
+    "151": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 64
+    },
+    "152": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 85
+    },
+    "153": {
+      "positives": 0,
+      "background": 32,
+      "available_background": 32
+    },
+    "154": {
+      "positives": 0,
+      "background": 18,
+      "available_background": 18
+    },
+    "155": {
+      "positives": 0,
+      "background": 12,
+      "available_background": 12
+    },
+    "161": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 74
+    },
+    "162": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 162
+    },
+    "163": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 83
+    },
+    "164": {
+      "positives": 0,
+      "background": 26,
+      "available_background": 26
+    },
+    "165": {
+      "positives": 0,
+      "background": 12,
+      "available_background": 12
+    },
+    "171": {
+      "positives": 0,
+      "background": 6,
+      "available_background": 6
+    },
+    "172": {
+      "positives": 0,
+      "background": 39,
+      "available_background": 39
+    },
+    "173": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 92
+    },
+    "174": {
+      "positives": 0,
+      "background": 60,
+      "available_background": 72
+    },
+    "175": {
+      "positives": 1,
+      "background": 60,
+      "available_background": 195
+    }
+  },
+  "label_policy": "仅明确钓鱼角色且有正金额活动，排除服务、其他风险冲突、案件核心地址及零地址；背景并非已证实正常。标签仅用于训练目标与分层。",
+  "source_policy": "离线观察窗口的弱标注对照，标签可晚于交易时间，非实时预测或实际洗钱概率。训练与验证、测试中心地址互斥，共用无标签交易图。",
+  "label_counts": {
+    "event_addresses": 1271742,
+    "risk": 5191,
+    "phishing": 5187,
+    "eligible_positive": 4280,
+    "excluded_case_or_zero": 7,
+    "service": 25298,
+    "poison_or_sanction": 31
+  },
+  "train": {
+    "addresses": 43461,
+    "positives": 2996,
+    "augmented": 91467
+  },
+  "validation": {
+    "addresses": 8691,
+    "positives": 642,
+    "true_positive": 551,
+    "false_positive": 439,
+    "true_negative": 7610,
+    "false_negative": 91,
+    "precision": 0.5565656565656566,
+    "recall": 0.8582554517133957,
+    "f1": 0.6752450980392157,
+    "ap": 0.7186312066283332,
+    "missing_rate": 0.22641557677802068,
+    "mean_score": 7.501138621735043
+  },
+  "test": {
+    "addresses": 8691,
+    "positives": 642,
+    "true_positive": 556,
+    "false_positive": 443,
+    "true_negative": 7606,
+    "false_negative": 86,
+    "precision": 0.5565565565565566,
+    "recall": 0.8660436137071651,
+    "f1": 0.6776355880560634,
+    "ap": 0.7102950795147309,
+    "missing_rate": 0.22584327713365868,
+    "mean_score": 7.574648098916387
+  },
+  "asset_coverage_tests": {
+    "USDT": {
+      "addresses": 6808,
+      "positives": 520,
+      "true_positive": 437,
+      "false_positive": 338,
+      "true_negative": 5950,
+      "false_negative": 83,
+      "precision": 0.5638709677419355,
+      "recall": 0.8403846153846154,
+      "f1": 0.6749034749034749,
+      "ap": 0.6861135372062638,
+      "missing_rate": 0.6999310691765934,
+      "mean_score": 7.3967024661437275
+    },
+    "USDC": {
+      "addresses": 2278,
+      "positives": 167,
+      "true_positive": 153,
+      "false_positive": 125,
+      "true_negative": 1986,
+      "false_negative": 14,
+      "precision": 0.5503597122302158,
+      "recall": 0.9161676646706587,
+      "f1": 0.6876404494382022,
+      "ap": 0.7172246265132091,
+      "missing_rate": 0.6984713112637505,
+      "mean_score": 7.387326000182369
+    },
+    "USDT+USDC": {
+      "addresses": 8262,
+      "positives": 620,
+      "true_positive": 532,
+      "false_positive": 441,
+      "true_negative": 7201,
+      "false_negative": 88,
+      "precision": 0.5467625899280576,
+      "recall": 0.8580645161290322,
+      "f1": 0.6679221594475832,
+      "ap": 0.6900767376612316,
+      "missing_rate": 0.46496203581085466,
+      "mean_score": 7.554362422445964
+    },
+    "ETH": {
+      "addresses": 1027,
+      "positives": 62,
+      "true_positive": 61,
+      "false_positive": 19,
+      "true_negative": 946,
+      "false_negative": 1,
+      "precision": 0.7625,
+      "recall": 0.9838709677419355,
+      "f1": 0.8591549295774648,
+      "ap": 0.805350549742227,
+      "missing_rate": 0.6988818247195016,
+      "mean_score": 6.26231895138918
+    },
+    "USDT+ETH": {
+      "addresses": 7375,
+      "positives": 553,
+      "true_positive": 472,
+      "false_positive": 344,
+      "true_negative": 6478,
+      "false_negative": 81,
+      "precision": 0.5784313725490197,
+      "recall": 0.8535262206148282,
+      "f1": 0.6895544192841491,
+      "ap": 0.7131206578569631,
+      "missing_rate": 0.46739426165946607,
+      "mean_score": 7.39981698582454
+    },
+    "USDC+ETH": {
+      "addresses": 2980,
+      "positives": 206,
+      "true_positive": 192,
+      "false_positive": 139,
+      "true_negative": 2635,
+      "false_negative": 14,
+      "precision": 0.5800604229607251,
+      "recall": 0.9320388349514563,
+      "f1": 0.7150837988826816,
+      "ap": 0.7513908149008874,
+      "missing_rate": 0.4633438610343466,
+      "mean_score": 7.146125296133557
+    },
+    "USDT+USDC+ETH": {
+      "addresses": 8691,
+      "positives": 642,
+      "true_positive": 556,
+      "false_positive": 443,
+      "true_negative": 7606,
+      "false_negative": 86,
+      "precision": 0.5565565565565566,
+      "recall": 0.8660436137071651,
+      "f1": 0.6776355880560634,
+      "ap": 0.7102950795147309,
+      "missing_rate": 0.22584327713365868,
+      "mean_score": 7.574648098916387
+    }
+  },
+  "alternate_background_test": {
+    "addresses": 8691,
+    "positives": 642,
+    "true_positive": 556,
+    "false_positive": 233,
+    "true_negative": 7816,
+    "false_negative": 86,
+    "precision": 0.7046894803548795,
+    "recall": 0.8660436137071651,
+    "f1": 0.777078965758211,
+    "ap": 0.7663356773147528,
+    "missing_rate": 0.23041114577998575,
+    "mean_score": 6.072727565726608
+  },
+  "heldout_service_review": {
+    "addresses": 23903,
+    "flagged": 10
+  },
+  "excluded_addresses": [
+    "0x0000000000000000000000000000000000000000",
+    "0x0ddf0480016e6bcb2c1f5d190d221fba1320697e",
+    "0x28c6c06298d514db089934071355e5743bf21d60",
+    "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+    "0x9749292d74fd460982d0912ea9515ea24736c762",
+    "0xdfd5293d8e347dfe59e90efd55b2956a1343963d",
+    "0xee7ae85f2fe2239e27d9c1e23fffe168d63b4055"
+  ],
+  "partitions_sha256": "45a13714e220d1681622ae46c6d9f762f36b5d536723b35fb80845bbfe550d9d"
+}

@@ -1,4 +1,7 @@
 #!/bin/zsh
 set -e
 cd -- "${0:A:h}"
-exec /opt/anaconda3/envs/web3aml/bin/python run_web.py
+if [[ -x .venv/bin/python ]]; then
+  exec .venv/bin/python -B run_web.py
+fi
+exec python3 -B run_web.py

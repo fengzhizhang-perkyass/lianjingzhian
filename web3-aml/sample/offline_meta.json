@@ -1,0 +1,21 @@
+{
+  "batch_id": "builtin",
+  "assets": [
+    "USDT",
+    "USDC",
+    "ETH"
+  ],
+  "start": 1793305200,
+  "end": 1793491200,
+  "case_sha256": "0dee8422f4c3e62baf202a4e07aa2cc390599c5ca66556b571e77b030959cca5",
+  "source_hashes": {
+    "contracts.json.gz": "fada75797329570f55e1f202713b8c93bb396d6a2113a5c2bb77a8a601f1063c",
+    "details.json.gz": "e2e48b0737346e548cfe10c82ce978de63445bcd5a8c07026bdb6fc1942753e0",
+    "fees.json.gz": "061149001c73abcaad33a3b0f5fe7d50a71f3083b5f5b56c5eb98b63aa05e27d",
+    "labels.json.gz": "18317635b2261258e203271ead50e2f91c3754d4ace675d322c5b347aa323d9a",
+    "native.json.gz": "24fc4ab1aa85cad85b2d3ab29589cf5df90a3449a3f0852f9dbacc682eab3290",
+    "tokens.json.gz": "5439779ab1095895bcd25d5f6650e2a75f3efd1039ec1a456c63f2fe74455032"
+  },
+  "labels_sha256": "18317635b2261258e203271ead50e2f91c3754d4ace675d322c5b347aa323d9a",
+  "sample": true
+}

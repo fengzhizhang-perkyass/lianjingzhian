@@ -1,1 +1,1 @@
-"""HTTP adapter for the original, unchanged AML services."""
+"""Local Ethereum workbench API."""

@@ -1,6 +1,8 @@
 import { riskScoreHTML, riskLevelsHTML, $, escape, number, levelName, table, json, metric } from '../dom.js';
 import { plot, basicFigure, clearPlots } from '../charts.js';
-import { publicText } from '../display-metadata.js';
+import { sessionKey, localRead, localSave } from '../state.js';
+import { api, ctx, scope, transferTable, facts, showError, ASSETS, available, stamp, amountHTML } from '../offline.js';
+const publicText=String;
 
 const responsibilities={behavior:'描述地址自身的交易规模、频率和活跃习惯。',context:'描述地址与关联地址之间的行为差异。',structure:'描述资金收支方向、汇聚分散情况及关联交易属性。'};
 const labels={behavior:'交易行为画像',context:'邻域行为偏离',structure:'资金流转特征'};
@@ -23,34 +25,81 @@ function waterfall(scoring,groups) {
   const f=basicFigure([{type:'waterfall',x:['模型基准',...groups.map(g=>publicText(g.label)),'模型原始输出'],y:[scoring.base_value,...groups.map(g=>g.contribution),0],measure:['absolute',...groups.map(()=> 'relative'),'total'],increasing:{marker:{color:'#C45263'}},decreasing:{marker:{color:'#3979B7'}}}]);
   f.layout.xaxis={automargin:true};f.layout.yaxis={title:{text:'原始输出（logit）'}};return f;
 }
-export function renderRisk(record) {
-  const a=record.analysis,s=a.scoring_analysis,r=a.risk,dual=s.kind==='dual_view';
+export function renderRisk(r){
+  const groups=(r.groups||[]).map((g,i)=>({...g,key:Object.keys(labels)[i],label:g.label||Object.values(labels)[i]}));
   clearPlots('#risk-results');
   $('#risk-empty').hidden=true;$('#risk-results').hidden=false;
-  $('#overall-score').innerHTML=riskScoreHTML(r.overall_score);
+  $('#overall-score').innerHTML=riskScoreHTML(r.score);
   $('#risk-level-guide').innerHTML=riskLevelsHTML();
-  $('#risk-level').textContent=levelName(r.risk_level);$('#risk-level').className='risk-badge '+r.risk_level;
-  $('#risk-marker').style.left=`${Math.max(0,Math.min(100,r.overall_score))}%`;
-  $('#risk-model').textContent=dual?'SA-DCF · 结构–属性双视图协同融合':'多维证据风险识别';
-  $('#contribution-target').textContent=dual?'联合分支的真实归因':'三类证据的真实归因';
-  const groups=(s.groups||[]).map(g=>({...g,label:dual?publicText(g.label):(labels[g.key]||publicText(g.label))}));
-  plot('#contribution-chart',contributionFigure(groups,dual?'联合分支原始输出贡献（logit）':'模型原始输出贡献（logit）'));
-  plot('#waterfall-chart',waterfall(s,groups));
-  $('#calibration-note').textContent=dual?'此图解释联合模型的原始输出；最终综合风险按已核验的评分流程给出。特征贡献不是最终概率的增量。':`基准与各组贡献共同重建模型原始输出，再转换为风险分。加性核对误差 ${number(s.additivity_residual,10)}；各组不是独立风险评分。`;
-  $('#ethereum-views').hidden=!dual;
-  if(!dual){
-    $('#route-scores').innerHTML=groups.map(g=>`<article class="route-item"><header><h3>${escape(g.label)}</h3><strong>${signed(g.contribution)}</strong></header><span class="contribution">对模型原始输出的贡献</span><p>${escape(responsibilities[g.key]||g.responsibility||'')}</p></article>`).join('');
-    $('#ethereum-views').replaceChildren();
-    featurePanels('#feature-groups',groups,s.evidence,'btc-feature');
-  } else {
-    const branches=s.branches||[],summary=s.structure_summary||{},graph=a.graph_evidence||{};
-    $('#route-scores').innerHTML=`<article class="route-item"><header><h3>交易属性画像</h3><strong>56维</strong></header><p>收支规模、交易节奏、活跃习惯与交易对手统计。</p></article><article class="route-item"><header><h3>交易结构表征</h3><strong>${escape(summary.dimensions||32)}维</strong></header><p>有向交易关系、金额与交互次数共同形成账户上下文。</p></article><article class="route-item"><header><h3>双视图融合结果</h3><strong>协同研判</strong></header><p>结构与属性证据共同形成综合风险判断。</p></article>`;
-    $('#ethereum-views').innerHTML=`<article class="panel structure-summary"><div class="panel-heading"><h3>当前地址的交易结构</h3><span>真实观察记录</span></div><div class="metric-row">${[['转出关联',graph.out_degree],['转入关联',graph.in_degree],['观测交易数',summary.observed_transaction_count],['交易对手数',summary.observed_counterparty_count],['结构表示维度',summary.dimensions||32]].map(([l,v])=>metric(l,number(v,0))).join('')}</div><p>图结构编码器学习交易对手、交互方向、金额和次数的上下文，将中心账户表示为32维潜在特征。</p>${summary.counterparty_preview?.length?`<details class="observed-peers"><summary>查看真实观测交易对手摘录</summary><div class="peer-addresses">${summary.counterparty_preview.map(peer=>`<code>${escape(typeof peer==='string'?peer:peer.address_id||peer.address)}</code>`).join('')}</div><p class="muted">摘录来自观测关系图，不是注意力权重或节点归因。</p></details>`:''}</article><div id="branch-explanations"></div>`;
-    $('#feature-groups').replaceChildren();
-    $('#branch-explanations').innerHTML=branches.map((b,i)=>`<details class="detail-panel branch-explanation"><summary>${b.key==='attribute'?'属性分支':'联合分支'}的真实解释 <span>原始输出贡献，加性核对误差 ${number(b.additivity_residual,10)}</span></summary><div id="branch-groups-${i}" class="plot"></div><div id="branch-features-${i}"></div></details>`).join('');
-    branches.forEach((b,i)=>{plot(`#branch-groups-${i}`,contributionFigure(b.groups||[],(b.key==='attribute'?'属性分支':'联合分支')+'原始输出贡献（logit）'));featurePanels(`#branch-features-${i}`,b.groups||[],b.evidence,`eth-branch-${i}`,b.key==='attribute'?'属性分支':'联合分支');});
+  $('#risk-level').textContent=levelName(r.level);$('#risk-level').className='risk-badge '+(r.score>=80?'CRITICAL':r.score>=60?'HIGH':r.score>=30?'MEDIUM':'LOW');
+  $('#risk-marker').style.left=Math.max(0,Math.min(100,r.score))+'%';
+  $('#risk-model').textContent='SA-DCF · '+(r.rank?'全批次排名第 '+number(r.rank,0)+' 位':'地址综合风险识别');
+  $('#contribution-target').textContent='TreeSHAP · 原始输出贡献';
+  plot('#contribution-chart',contributionFigure(groups));
+  plot('#waterfall-chart',waterfall(r,groups));
+  const residual=groups.reduce((sum,g)=>sum+g.contribution,r.base_value)-r.raw_margin;
+  $('#calibration-note').textContent=`模型基准 ${number(r.base_value,5)} + 各组贡献 → 原始输出 ${number(r.raw_margin,5)}。加性核对误差 ${number(Math.abs(residual),10)}。`;
+  $('#route-scores').innerHTML=groups.map(g=>`<article class="route-item"><header><h3>${escape(g.label)}</h3><strong>${signed(g.contribution)}</strong></header><span class="contribution">对模型原始输出的贡献</span><p>${escape(responsibilities[g.key])}</p></article>`).join('');
+  const data=Object.fromEntries(groups.map(g=>[g.key,(g.features||[]).map(f=>({feature:f.name,feature_value:f.value,model_input_value:f.model_input_value??f.value,contribution:f.contribution}))]));
+  featurePanels('#feature-groups',groups,data,'address-feature','SA-DCF');
+  const batch=ctx.batches.find(b=>b.batch_id===ctx.batch_id);
+  const anomalies=r.anomalies||[], stats=r.statistics||[];
+  const evidence=(list,empty)=>list.length?list.map(row=>`<details class="score-proof">
+    <summary><b>${escape(row.name?.startsWith(row.asset)?row.name:[row.asset,row.name].filter(Boolean).join(' · '))}</b> ${row.time?'触发于 '+stamp(row.time)+' UTC · ':''}${escape(row.detail||'')}</summary>
+    ${facts(row)}
+    ${row.first_event_id?'<button class="text-button" data-detail="'+escape(row.first_event_id)+'" data-asset="'+escape(row.asset)+'">首次大额事件 · '+stamp(row.first_detected_time)+' UTC →</button>':''}
+    ${(row.event_ids||[]).map((id,i)=>`<button class="text-button" data-detail="${escape(id)}" data-asset="${escape(row.asset)}">核对事件 ${i+1} →</button>`).join('')}
+    </details>`).join(''):`<p class="muted">${empty}</p>`;
+  $('#score-breakdown').innerHTML=`<div class="panel score-evidence">
+    <div class="flow-row split"><h3>综合风险依据</h3><small>评分观察期 · ${stamp(r.observed_start??batch?.start)} 至 ${stamp(r.observed_end??batch?.end)} UTC</small></div>
+    ${r.risk_label?'<p class="label-warning"><strong>命中风险标签</strong> · 请核对下方标签来源和地址角色，即使综合分较低也应保留此线索。</p>':''}
+    <div class="metric-row">${metric('模型风险分析',number(r.model_score))}${metric('评分置信度',r.confidence==null?'—':number(r.confidence*100,1)+'%')}${metric('修正后模型分',number(r.adjusted_score))}${metric('资金行为异常',number(r.behavior_score))}</div>
+    <p class="muted">评分置信度反映交易证据的充分程度。综合分取修正后模型分和资金行为异常分中的较高值，用于确定核查优先级。</p>
+    ${r.confidence_detail?`<details class="score-proof"><summary>评分置信度依据 · ${r.confidence_detail.tx_count} 笔独立交易，${r.confidence_detail.peer_count} 个交易对手</summary>${facts(r.confidence_detail)}</details>`:''}
+    <h3>重大异常行为发现</h3>${evidence(anomalies,'当前观察期内未发现符合条件的重大异常行为。')}
+    <h3>统计异常检测</h3>${evidence(stats,'当前未发现显著统计异常。')}
+    <details class="score-proof"><summary>标签详情 · ${escape(r.label?.entity_name||r.label?.label||'暂无实体名称')}</summary>${r.label?facts(r.label):'标签库未收录，不能据此推断风险等级。'}</details>
+  </div>`;
+  $('#trace-hint').textContent=ctx.mode==='case'?'币安案复盘 · 追踪指定入账及后续去向。':'默认核对上游一跳及全部可追溯的下游转移。';
+  const panel=$('#address-activity');
+  panel.replaceChildren();
+  for(const asset of ASSETS)activityCard(panel,r,asset);
+}
+function activityCard(panel,r,asset){
+  const supported=available().includes(asset),a=r.activity?.[asset]||{};
+  const key=`${sessionKey}:activity:${ctx.batch_id}:${r.address}:${asset}`;
+  const saved=localRead(key)||{};
+  const card=document.createElement('article');
+  card.id='activity-'+asset;card.className='panel activity-card';
+  card.innerHTML=`<header class="flow-row split"><h3><button aria-expanded="true" type="button" aria-controls="activity-body-${asset}">${asset} 地址活动</button></h3>
+    <button class="secondary" data-trace-coin="${asset}" ${supported?'':'disabled'}>追踪 ${asset} →</button></header>
+    <div id="activity-body-${asset}">${!supported?'<p class="muted">当前批次未导入该币种。</p>':`<div class="metric-row">${metric('转入笔数',a.in_count??0)}${metric('转出笔数',a.out_count??0)}
+      <div class="mini-metric"><strong>${amountHTML(a.in_amount??'0')}</strong><span>转入总额 · ${asset}</span></div>
+      <div class="mini-metric"><strong>${amountHTML(a.out_amount??'0')}</strong><span>转出总额 · ${asset}</span></div></div>
+    <div class="switch-set"><button data-direction="in">转入</button><button data-direction="out">转出</button><button data-direction="all">异常交易</button></div>
+    <div class="table-scroll"></div><div class="flow-row split"><small role="status"></small><div class="flow-row"><button class="secondary" data-prev>上一页</button><button class="secondary" data-next>下一页</button></div></div>`}</div>`;
+  panel.append(card);
+  const toggle=$('h3 button',card),body=$('#activity-body-'+asset,card);
+  body.hidden=!!saved.hidden;toggle.setAttribute('aria-expanded',String(!body.hidden));
+  toggle.onclick=()=>{saved.hidden=body.hidden=!body.hidden;toggle.setAttribute('aria-expanded',String(!body.hidden));localSave(key,saved);};
+  if(!supported)return;
+  let serial=0;
+  const target=$('.table-scroll',card),prev=$('[data-prev]',card),next=$('[data-next]',card),info=$('small',card);
+  async function load(direction,offset=0){
+    const n=++serial;
+    card.querySelectorAll('[data-direction]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.direction===direction)));
+    target.textContent='正在读取交易…';prev.disabled=next.disabled=true;info.textContent='';
+    try{
+      const out=await api('transfers',{...scope(asset),address:r.address,direction,offset,limit:5,min_score:direction==='all'?30:undefined});
+      if(n!==serial||!card.isConnected)return;
+      if(offset&&offset>=out.total)return load(direction);
+      Object.assign(saved,{direction,offset});localSave(key,saved);
+      transferTable(target,out.items,asset);
+      info.textContent=(direction==='all'?'规则分 ≥ 30 · ':'')+'共 '+out.total+' 笔'+(out.total?' · 第 '+(offset/5+1)+' 页':'');
+      prev.disabled=offset===0;next.disabled=offset+5>=out.total;
+      prev.onclick=()=>load(direction,offset-5);next.onclick=()=>load(direction,offset+5);
+    }catch(err){if(n===serial)showError(target,err);}
   }
-  const graph=a.graph_evidence||{};
-  $('#graph-statistics').innerHTML=[['出度',graph.out_degree],['入度',graph.in_degree],['已评分邻居平均风险',graph.one_hop_avg_risk],['高风险邻居比例',graph.one_hop_high_risk_ratio]].map(([l,v])=>metric(l,number(v))).join('');
-  json('#analysis-json',a);
+  card.querySelectorAll('[data-direction]').forEach(b=>b.onclick=()=>load(b.dataset.direction));
+  load(['out','all'].includes(saved.direction)?saved.direction:'in',Number.isSafeInteger(saved.offset)&&saved.offset>0?saved.offset:0);
 }

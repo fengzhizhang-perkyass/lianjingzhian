@@ -1,3 +1,11 @@
--r requirements-runtime.txt
-fastapi==0.147.0
+# Python 3.11
+fastapi>=0.115,<1
 uvicorn>=0.30,<1
+pydantic>=2.7,<3
+numpy>=1.26,<3
+scipy>=1.11,<2
+lightgbm>=4.3,<5
+scikit-learn>=1.4,<2
+PyYAML>=6,<7
+openai>=1.50,<3
+python-dotenv>=1,<2
